@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-11-29T07:36:57+00:00",
+ "updated": "2026-11-29T20:38:28+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -429,6 +429,30 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
+   "title": "CVE-2026-135796",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135796",
+   "summary": "A vulnerability was determined in Volans NGFW Next-Generation Firewall r5.1. This issue affects the function exec/system of the file modules/assets/port_serve_scan.mds of the component Web Management UI. This manipulation of the argument ta…",
+   "date": "2026-11-24T19:18:14.430000+00:00",
+   "cvss": 9.9,
+   "sev": "crit",
+   "platforms": [
+    "réseau"
+   ]
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-135791",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-135791",
+   "summary": "A flaw has been found in Panabit Smart Application Gateway TANGr7p10. This vulnerability affects the function edit_data_pie of the file /cgi-bin/flowcontrol/ajax_data_pie. This manipulation of the argument Name causes os command injection.…",
+   "date": "2026-11-24T18:19:02.880000+00:00",
+   "cvss": 9.9,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
    "title": "CVE-2026-125717",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125717",
    "summary": "Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulner…",
@@ -652,28 +676,6 @@ window.ARSENAL_FEEDS = {
    "date": "2026-11-20T12:00:00+00:00",
    "cvss": null,
    "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-133323",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133323",
-   "summary": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to conduct a blind command injection attack due to insufficient parameter sanitizat…",
-   "date": "2026-11-19T17:18:52.880000+00:00",
-   "cvss": 10.0,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-133303",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133303",
-   "summary": "A vulnerability in the Audio, Web, and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to leverage pre-staged malicious content to conduct an XML injection attack due to…",
-   "date": "2026-11-19T17:18:51.670000+00:00",
-   "cvss": 9.8,
-   "sev": "crit",
    "platforms": []
   },
   {
