@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-11-28T20:13:07+00:00",
+ "updated": "2026-11-29T07:36:57+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -429,6 +429,19 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
+   "title": "CVE-2026-125717",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-125717",
+   "summary": "Adobe Campaign Classic (ACC) is affected by an Improper Neutralization of Special Elements used in an SQL Command ('SQL Injection') vulnerability that could result in privilege escalation. A low-privileged attacker could exploit this vulner…",
+   "date": "2026-11-24T18:18:54.533000+00:00",
+   "cvss": 9.6,
+   "sev": "crit",
+   "platforms": [
+    "web"
+   ]
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
    "title": "CVE-2026-123987",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-123987",
    "summary": "Adobe Campaign Classic (ACC) is affected by an Improper Control of Generation of Code ('Code Injection') vulnerability that could result in arbitrary code execution in the context of the current user. A low-privileged attacker could exploit…",
@@ -694,17 +707,6 @@ window.ARSENAL_FEEDS = {
    "date": "2026-11-19T12:00:00+00:00",
    "cvss": null,
    "sev": "high",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-131914",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-131914",
-   "summary": "Deserialization of untrusted data in double-submit cookie vs. form field validation in Idunno.AntiCsrf versions through 0.9.1 Beta on ASP.NET allows remote unauthenticated attackers to execute code via object injection",
-   "date": "2026-11-19T02:17:20.360000+00:00",
-   "cvss": 9.8,
-   "sev": "crit",
    "platforms": []
   },
   {
