@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-12-06T07:42:22+00:00",
+ "updated": "2026-12-06T20:38:00+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -135,6 +135,19 @@ window.ARSENAL_FEEDS = {
    "sev": null,
    "platforms": [
     "windows"
+   ]
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-145040",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145040",
+   "summary": "WWBN AVideo before 29.9.0 contains a blind sql injection vulnerability that allows unauthenticated attackers to infer database contents by supplying unsafe sort keys to the public video listing ORDER BY clause. Attackers can extract users.r…",
+   "date": "2026-12-04T17:19:29.580000+00:00",
+   "cvss": 9.8,
+   "sev": "crit",
+   "platforms": [
+    "web"
    ]
   },
   {
@@ -376,6 +389,17 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
+   "title": "CVE-2026-143935",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143935",
+   "summary": "A vulnerability has been found in Edimax BR-6208AC 1.03. This affects the function formWlbasic of the file /goform/formWlbasic of the component Web-based Configuration Interface. Such manipulation of the argument rootAPmac leads to os comma…",
+   "date": "2026-12-03T21:18:04.990000+00:00",
+   "cvss": 9.1,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
    "title": "CVE-2026-18160",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160",
    "summary": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical fun…",
@@ -463,19 +487,6 @@ window.ARSENAL_FEEDS = {
    "cvss": 9.9,
    "sev": "crit",
    "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-141455",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141455",
-   "summary": "The WP Event Aggregator: Import Eventbrite events, Meetup events, social events and any iCal Events into Event Calendar plugin for WordPress is vulnerable to Remote Code Execution in all versions up to, and including, 1.9.5 via the 'atts' p…",
-   "date": "2026-12-03T07:17:24.770000+00:00",
-   "cvss": 9.8,
-   "sev": "crit",
-   "platforms": [
-    "web"
-   ]
   },
   {
    "source": "NVD · CVE notés CVSS",
@@ -568,23 +579,23 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
+   "title": "CVE-2026-141472",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141472",
+   "summary": "Mongoose is an embedded web server and network library. Prior to 7.24, a remote unauthenticated TLS client can cause a heap out-of-bounds read in mg_tls_server_recv_hello() in src/tls_builtin.c and the generated mongoose.c when Mongoose use…",
+   "date": "2026-12-01T21:17:11.170000+00:00",
+   "cvss": 8.7,
+   "sev": "high",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
    "title": "CVE-2026-141471",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141471",
    "summary": "Mongoose is an embedded web server and network library. From 7.17 until 7.24, Mongoose's MG_TLS_BUILTIN client in src/tls_builtin.c can accept an attacker-controlled server certificate chain when configured with a single DER CA certificate…",
    "date": "2026-12-01T21:17:11.010000+00:00",
    "cvss": 9.1,
    "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-141470",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141470",
-   "summary": "Mongoose is an embedded web server and network library. From 7.21 until 7.24, Mongoose's built-in TCP/IP stack with MG_ENABLE_TCPIP and MG_ENABLE_IPV6 enabled can dereference a null IPv4 header in getpeer() in src/net_builtin.c when rx_tcp(…",
-   "date": "2026-12-01T21:17:10.833000+00:00",
-   "cvss": 8.2,
-   "sev": "high",
    "platforms": []
   },
   {
@@ -687,19 +698,6 @@ window.ARSENAL_FEEDS = {
    "cvss": null,
    "sev": null,
    "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-137456",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137456",
-   "summary": "FreeRDP before 3.33.0 contains an integer overflow in the client GDI handling of accumulated drawing-order bounds: wrapped INT32 coordinates yield a zero-width clip region that causes clipping to be skipped in gdi_FillRect. A malicious RDP…",
-   "date": "2026-11-26T16:17:53.343000+00:00",
-   "cvss": 9.8,
-   "sev": "crit",
-   "platforms": [
-    "windows"
-   ]
   },
   {
    "source": "CISA · Advisories",
