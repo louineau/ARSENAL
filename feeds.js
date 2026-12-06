@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-12-05T20:37:11+00:00",
+ "updated": "2026-12-06T07:42:22+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -376,6 +376,17 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
+   "title": "CVE-2026-18160",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160",
+   "summary": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical fun…",
+   "date": "2026-12-03T20:17:49.070000+00:00",
+   "cvss": 9.6,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
    "title": "CVE-2026-18155",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18155",
    "summary": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 and could allow a remote attacker to execute arbitrary code due to deserialization of untrusted data.",
@@ -688,19 +699,6 @@ window.ARSENAL_FEEDS = {
    "sev": "crit",
    "platforms": [
     "windows"
-   ]
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-132165",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-132165",
-   "summary": "Missing Authentication for Critical Function vulnerability in Drupal Drupal core allows Exploiting Incorrectly Configured Access Control Security Levels. This issue affects Drupal core versions: from 0.0.0 to 10.6.22, from 11.0.0 to 11.3.22…",
-   "date": "2026-11-26T01:17:10.290000+00:00",
-   "cvss": 9.8,
-   "sev": "crit",
-   "platforms": [
-    "web"
    ]
   },
   {
