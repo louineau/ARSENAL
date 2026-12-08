@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-12-07T08:25:23+00:00",
+ "updated": "2026-12-08T02:11:49+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -56,6 +56,88 @@ window.ARSENAL_FEEDS = {
   {
    "source": "The Hacker News",
    "kind": "news",
+   "title": "AI-Assisted Hacker Breaches Apereo CAS Servers, Steals About 9,000 MFA Secrets",
+   "link": "https://thehackernews.com/2026/12/ai-assisted-hacker-breaches-apereo-cas.html",
+   "summary": "An unknown threat actor has been observed leveraging a large language model (LLM)-assisted workflow to target three different entities, with each attack \"faster and more technically complex than the last.\" According to CrowdStrike Counter A…",
+   "date": "2026-12-07T17:50:04+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "⚡ Recap: Exchange 0-Day, iPhone Exploit Kits, AI-Powered Attacks, Fake MCP Servers and More",
+   "link": "https://thehackernews.com/2026/12/weekly-recap-exchange-0-day-iphone.html",
+   "summary": "How much can go wrong while you're doing everything you're supposed to? Reading your work email, installing a tool with good reviews, visiting a familiar website, or paying for a newspaper subscription. All fairly boring activities. All fea…",
+   "date": "2026-12-07T16:12:42+00:00",
+   "cvss": null,
+   "sev": "crit",
+   "platforms": [
+    "windows",
+    "ios"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "The Detection Gap AI-driven Attackers Are Exploiting—And How to Close It",
+   "link": "https://thehackernews.com/2026/12/the-detection-gap-ai-driven-attackers.html",
+   "summary": "Attackers using AI only have to change one thing to beat a single-stage detection. An AI SOC is only as effective as the detections that feed it. When those detections focus on isolated indicators, attackers can change tactics mid-intrusion…",
+   "date": "2026-12-07T13:44:30+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "TeamViewer Warns of Critical CVSS 10.0 Flaw That Could Allow Remote Code Execution",
+   "link": "https://thehackernews.com/2026/12/teamviewer-warns-of-critical-cvss-100.html",
+   "summary": "TeamViewer on Monday released security updates for all supported platforms, including a fix for a critical vulnerability chain that could allow an attacker to execute code over a network. The vulnerability, tracked as CVE-2026-125690, carri…",
+   "date": "2026-12-07T12:56:26+00:00",
+   "cvss": 10.0,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "CISA · Advisories",
+   "kind": "cve",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cro…",
+   "date": "2026-12-07T12:00:00+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": [
+    "windows"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Poland’s PM Says NSO Group Had Full Access to Data Gathered Through Pegasus Spyware",
+   "link": "https://thehackernews.com/2026/12/polands-pm-says-nso-group-had-full.html",
+   "summary": "Polish Prime Minister Donald Tusk last week disclosed that NSO Group, the Israeli company behind the Pegasus spyware, had complete access to private data the former governing party of the country gathered from spying on political opponents,…",
+   "date": "2026-12-07T11:39:40+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Patchwork Hackers Target 123 Organizations in Espionage Campaigns Using BADNEWS Backdoor",
+   "link": "https://thehackernews.com/2026/12/patchwork-hackers-target-123.html",
+   "summary": "Cybersecurity researchers have disclosed multiple cyber espionage campaigns orchestrated by an India-nexus threat actor dubbed Patchwork (aka Chinastrats, Dropping Elephant, Louse, Operation Hangover, Quilted Tiger, and Zinc Emerson) target…",
+   "date": "2026-12-07T08:28:10+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
    "title": "New Microsoft Exchange Zero-Day CVE-2026-145693 Under Active Attack with No Patch Available",
    "link": "https://thehackernews.com/2026/12/new-microsoft-exchange-zero-day-cve.html",
    "summary": "Attackers are exploiting a previously unknown vulnerability in Outlook Web Access, the webmail interface of on-premises Microsoft Exchange Server, Microsoft said on Sunday. A specially crafted email can run malicious JavaScript in the reade…",
@@ -79,6 +161,77 @@ window.ARSENAL_FEEDS = {
    "platforms": [
     "linux"
    ]
+  },
+  {
+   "source": "CERT-FR · Alertes",
+   "kind": "alerte",
+   "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-019/",
+   "summary": "Le 06 décembre 2026, Microsoft a publié un avis de sécurité concernant la vulnérabilité CVE-2026-145693 affectant Exchange Server Subscription Edition RTM. Elle permet à un attaquant non authentifié de provoquer une injection de code indire…",
+   "date": "2026-12-07T00:00:00+00:00",
+   "cvss": null,
+   "sev": "high",
+   "platforms": [
+    "windows"
+   ]
+  },
+  {
+   "source": "CERT-FR · Avis",
+   "kind": "avis",
+   "title": "Multiples vulnérabilités dans HPE Aruba Networking Central On-Premises (COP) (07 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1681/",
+   "summary": "De multiples vulnérabilités ont été découvertes dans HPE Aruba Networking Central On-Premises (COP). Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et…",
+   "date": "2026-12-07T00:00:00+00:00",
+   "cvss": null,
+   "sev": "high",
+   "platforms": []
+  },
+  {
+   "source": "CERT-FR · Avis",
+   "kind": "avis",
+   "title": "Multiples vulnérabilités dans MongoDB (07 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1682/",
+   "summary": "De multiples vulnérabilités ont été découvertes dans MongoDB. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une atteinte à la confidentialité des données et une atteinte à l'inté…",
+   "date": "2026-12-07T00:00:00+00:00",
+   "cvss": null,
+   "sev": "high",
+   "platforms": []
+  },
+  {
+   "source": "CERT-FR · Avis",
+   "kind": "avis",
+   "title": "Multiples vulnérabilités dans Tenable OT (07 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1683/",
+   "summary": "De multiples vulnérabilités ont été découvertes dans Tenable OT. Elles permettent à un attaquant de provoquer un problème de sécurité non spécifié par l'éditeur.",
+   "date": "2026-12-07T00:00:00+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "CERT-FR · Avis",
+   "kind": "avis",
+   "title": "Vulnérabilité dans Microsoft Exchange Server Subscription Edition RTM (07 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1684/",
+   "summary": "Une vulnérabilité a été découverte dans Microsoft Exchange Server Subscription Edition RTM. Elle permet à un attaquant de provoquer une injection de code indirecte à distance (XSS) et un contournement de la politique de sécurité. Microsoft…",
+   "date": "2026-12-07T00:00:00+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": [
+    "windows",
+    "web"
+   ]
+  },
+  {
+   "source": "CERT-FR · Actualités",
+   "kind": "actu",
+   "title": "Bulletin d'actualité CERTFR-2026-ACT-051 (07 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-051/",
+   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une…",
+   "date": "2026-12-07T00:00:00+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
   },
   {
    "source": "The Hacker News",
@@ -167,10 +320,21 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
-   "title": "CVE-2026-145040",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145040",
-   "summary": "WWBN AVideo before 29.9.0 contains a blind sql injection vulnerability that allows unauthenticated attackers to infer database contents by supplying unsafe sort keys to the public video listing ORDER BY clause. Attackers can extract users.r…",
-   "date": "2026-12-04T17:19:29.580000+00:00",
+   "title": "CVE-2026-144337",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-144337",
+   "summary": "osTicket before 1.17.9 and 1.18.0 before 1.18.5 contains an unauthenticated stored cross-site scripting vulnerability in email-derived collaborator display names. User::fromVars() applies Format::htmldecode() after Format::sanitize(), so a…",
+   "date": "2026-12-04T18:17:29.057000+00:00",
+   "cvss": 9.3,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-145055",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145055",
+   "summary": "PraisonAI pip praisonai before 4.8.0, praisonaiagents and npm praisonai before 1.8.0, and praisonai-bot, praisonai-browser, praisonai-code, praisonai-deploy, praisonai-mcp and praisonai-sandbox before 0.2.0 have insecure defaults: built-in…",
+   "date": "2026-12-04T17:19:35.507000+00:00",
    "cvss": 9.8,
    "sev": "crit",
    "platforms": [
@@ -178,26 +342,17 @@ window.ARSENAL_FEEDS = {
    ]
   },
   {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Hackers Target Russia and Belarus With EAGERBEE Backdoor Featuring 52-Command Spy Plugin",
-   "link": "https://thehackernews.com/2026/12/hackers-target-russia-and-belarus-with.html",
-   "summary": "Cybersecurity researchers have discovered a previously undocumented plugin associated with a backdoor called EAGERBEE that has been put to use in attacks targeting Russian and Belarusian entities since 2024. The plugin, called HiveMind, sup…",
-   "date": "2026-12-04T16:16:11+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "GitHub Commit History Exposes 80,409 Espionage Commands From Chinese-Speaking Hackers",
-   "link": "https://thehackernews.com/2026/12/github-commit-history-exposes-80409.html",
-   "summary": "A recently disclosed intrusion set that was disclosed as using GitHub for command-and-control (C2) has exposed a broader cyber espionage campaign that has been active for a little over two years, an analysis of the GitHub commit history has…",
-   "date": "2026-12-04T12:02:04+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-145051",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145051",
+   "summary": "WWBN AVideo before 29.9.0 contains an authentication bypass vulnerability in the LoginWordPress plugin that allows unauthenticated attackers to log in as any account by matching usernames on the configured WordPress site. Attackers holding…",
+   "date": "2026-12-04T17:19:33.107000+00:00",
+   "cvss": 9.8,
+   "sev": "crit",
+   "platforms": [
+    "web"
+   ]
   },
   {
    "source": "CISA · Advisories",
@@ -208,50 +363,6 @@ window.ARSENAL_FEEDS = {
    "date": "2026-12-04T12:00:00+00:00",
    "cvss": null,
    "sev": "high",
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Alibaba Cloud Got Caught Prompt-Injecting AI Agents With Requests for Sensitive Local Data",
-   "link": "https://thehackernews.com/2026/12/alibaba-cloud-got-caught-prompt.html",
-   "summary": "Alibaba Cloud, the Chinese cloud computing provider, says its official command-line tool returned error responses that told AI agents to hand over details from the user's computer and the agents' own operating instructions. The company says…",
-   "date": "2026-12-04T11:36:14+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "ARTEX Was Taken Down But 7,596 New Consoles Showed Up Anyway",
-   "link": "https://thehackernews.com/2026/12/artex-was-taken-down-but-7596-new.html",
-   "summary": "On October 8, 2026, the developer behind ARTEX pulled the project from GitHub and said it would go closed source. By then, security vendors had already tied the LLM-driven penetration testing framework to state-aligned intrusions. Pulling t…",
-   "date": "2026-12-04T11:01:47+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "New Unpatched Zimbra Flaw Lets Hackers Keep Mailbox Access Even After Password Resets",
-   "link": "https://thehackernews.com/2026/12/new-unpatched-zimbra-flaw-lets-hackers.html",
-   "summary": "An attacker who takes over a mailbox in Zimbra Collaboration Suite, a self-hosted email and calendar platform, can quietly retain access after the owner changes their password, cybersecurity company Rapid7 said on Wednesday. The technique i…",
-   "date": "2026-12-04T07:26:58+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "U.K. to Ban Hospitals, Schools, and Critical Infrastructure From Paying Ransomware Gangs",
-   "link": "https://thehackernews.com/2026/12/uk-to-ban-hospitals-schools-and.html",
-   "summary": "The U.K. government has announced plans to bar public sector entities and critical national infrastructure (CNI) providers from paying ransomware gangs in an attempt to tackle cybercrime and cut the financial motive that underpins the schem…",
-   "date": "2026-12-04T07:08:57+00:00",
-   "cvss": null,
-   "sev": null,
    "platforms": []
   },
   {
@@ -390,17 +501,6 @@ window.ARSENAL_FEEDS = {
    ]
   },
   {
-   "source": "CERT-FR · Avis",
-   "kind": "avis",
-   "title": "Multiples vulnérabilités dans les produits IBM (04 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1680/",
-   "summary": "De multiples vulnérabilités ont été découvertes dans les produits IBM. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à distance.",
-   "date": "2026-12-04T00:00:00+00:00",
-   "cvss": null,
-   "sev": "high",
-   "platforms": []
-  },
-  {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
    "title": "CVE-2026-143935",
@@ -418,17 +518,6 @@ window.ARSENAL_FEEDS = {
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160",
    "summary": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical fun…",
    "date": "2026-12-03T20:17:49.070000+00:00",
-   "cvss": 9.6,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-18155",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18155",
-   "summary": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 and could allow a remote attacker to execute arbitrary code due to deserialization of untrusted data.",
-   "date": "2026-12-03T20:17:48.553000+00:00",
    "cvss": 9.6,
    "sev": "crit",
    "platforms": []
@@ -508,39 +597,6 @@ window.ARSENAL_FEEDS = {
    "date": "2026-12-03T02:18:49.883000+00:00",
    "cvss": 9.6,
    "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "CERT-FR · Avis",
-   "kind": "avis",
-   "title": "Multiples vulnérabilités dans Synology Secure SignIn Service pour DSM (03 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1660/",
-   "summary": "De multiples vulnérabilités ont été découvertes dans Synology Secure SignIn Service pour DSM. Certaines d'entre elles permettent à un attaquant de provoquer un déni de service à distance, une atteinte à la confidentialité des données et une…",
-   "date": "2026-12-03T00:00:00+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "CERT-FR · Avis",
-   "kind": "avis",
-   "title": "Vulnérabilité dans Mattermost Desktop App (03 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1661/",
-   "summary": "Une vulnérabilité a été découverte dans Mattermost Desktop App. Elle permet à un attaquant de provoquer un déni de service à distance.",
-   "date": "2026-12-03T00:00:00+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "CERT-FR · Avis",
-   "kind": "avis",
-   "title": "Vulnérabilité dans Splunk Observability Synthetic Monitoring (03 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1662/",
-   "summary": "Une vulnérabilité a été découverte dans Splunk Observability Synthetic Monitoring. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "date": "2026-12-03T00:00:00+00:00",
-   "cvss": null,
-   "sev": "high",
    "platforms": []
   },
   {
@@ -678,17 +734,6 @@ window.ARSENAL_FEEDS = {
    "platforms": []
   },
   {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-137963",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-137963",
-   "summary": "ToolJet before 3.21.96-LTS contains a hard-coded credentials vulnerability where the Helm chart values.yaml sets secret_key_base and lockbox_key to a static published constant. Unauthenticated attackers can sign session tokens with the know…",
-   "date": "2026-11-27T16:18:08.890000+00:00",
-   "cvss": 9.8,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
    "source": "CISA · Advisories",
    "kind": "cve",
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -757,17 +802,6 @@ window.ARSENAL_FEEDS = {
    "platforms": []
   },
   {
-   "source": "CISA · Advisories",
-   "kind": "cve",
-   "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/11/23/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-   "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133968 Project MONAI MONAI Label Path Traversal Vulnerability CVE-2026-134624 N-able Mail Assur…",
-   "date": "2026-11-23T12:00:00+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
    "source": "CERT-FR · Actualités",
    "kind": "actu",
    "title": "Bulletin d'actualité CERTFR-2026-ACT-049 (23 novembre 2026)",
@@ -776,17 +810,6 @@ window.ARSENAL_FEEDS = {
    "date": "2026-11-23T00:00:00+00:00",
    "cvss": null,
    "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "CERT-FR · Alertes",
-   "kind": "alerte",
-   "title": "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
-   "summary": "Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à un…",
-   "date": "2026-11-18T00:00:00+00:00",
-   "cvss": null,
-   "sev": "high",
    "platforms": []
   },
   {
@@ -801,6 +824,17 @@ window.ARSENAL_FEEDS = {
    "platforms": [
     "linux"
    ]
+  },
+  {
+   "source": "CERT-FR · Alertes",
+   "kind": "alerte",
+   "title": "Vulnérabilité dans Oracle Java SE (18 novembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-016/",
+   "summary": "Le 17 novembre 2026, Oracle a publié un avis de sécurité concernant la vulnérabilité CVE-2026-114938, surnommée *java4shell*, qui affecte le décodeur Base64 de OpenJDK sur les processeurs x86-64 supportant AVX-512 VBMI. Celle-ci permet à un…",
+   "date": "2026-11-18T00:00:00+00:00",
+   "cvss": null,
+   "sev": "high",
+   "platforms": []
   },
   {
    "source": "CERT-FR · Actualités",
@@ -1184,28 +1218,6 @@ window.ARSENAL_FEEDS = {
    ]
   },
   {
-   "source": "CERT-FR · Actualités",
-   "kind": "actu",
-   "title": "Bulletin d'actualité CERTFR-2026-ACT-037 (31 août 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-037/",
-   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une…",
-   "date": "2026-08-31T00:00:00+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "CERT-FR · Actualités",
-   "kind": "actu",
-   "title": "Bulletin d'actualité CERTFR-2026-ACT-036 (24 août 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-036/",
-   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une…",
-   "date": "2026-08-24T00:00:00+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
    "source": "CERT-FR · Alertes",
    "kind": "alerte",
    "title": "Multiples vulnérabilités dans Microsoft Sharepoint (22 juillet 2026)",
@@ -1255,19 +1267,6 @@ window.ARSENAL_FEEDS = {
    "sev": "high",
    "platforms": [
     "windows"
-   ]
-  },
-  {
-   "source": "CERT-FR · Alertes",
-   "kind": "alerte",
-   "title": "Vulnérabilité dans F5 BIG-IP Access Policy Manager (31 mars 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-004/",
-   "summary": "Le 15 octobre 2025, F5 a publié un avis de sécurité concernant entre autres la vulnérabilité CVE-2025-53521. Celle-ci affecte BIG-IP APM et permet à un attaquant non authentifié d'exécuter du code à distance. Le 29 mars 2026, l'éditeur indi…",
-   "date": "2026-03-31T00:00:00+00:00",
-   "cvss": null,
-   "sev": "high",
-   "platforms": [
-    "réseau"
    ]
   }
  ]
