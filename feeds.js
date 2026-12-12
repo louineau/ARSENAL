@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-12-11T15:16:36+00:00",
+ "updated": "2026-12-12T09:41:46+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -56,6 +56,17 @@ window.ARSENAL_FEEDS = {
   {
    "source": "The Hacker News",
    "kind": "news",
+   "title": "Hackers Exploit Critical Vite Flaw to Deploy Havoc via Shellcode Hidden in Battery Chemistry Data",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-vite-flaw-to.html",
+   "summary": "Threat actors have been observed exploiting a critical security flaw in Vite, a frontend build tool and development server, to deliver a Rust-based shellcode loader designed to deploy the Havoc command-and-control (C2) framework on compromi…",
+   "date": "2026-12-11T16:41:37+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
    "title": "Hackers Begin Probing Microsoft IIS2Bleed Flaw as NemesIIS Attacks Hit Over 3,200 Servers",
    "link": "https://thehackernews.com/2026/12/hackers-begin-probing-microsoft.html",
    "summary": "Threat actors have been observed probing for a newly patched Microsoft HTTP.sys vulnerability called IIS2Bleed, according to Previdian. The threat intelligence firm said it detected activity targeting CVE-2026-145705 (CVSS score: 7.5) again…",
@@ -84,6 +95,17 @@ window.ARSENAL_FEEDS = {
    "link": "https://thehackernews.com/2026/12/github-confirms-enterprise-customer.html",
    "summary": "The May supply chain attack on GitHub exposed information that some of its enterprise customers had supplied to the company. The theft is now put at about 4,300 internal repositories, around 500 more than first reported. Affected customers…",
    "date": "2026-12-11T12:00:03+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "CISA · Advisories",
+   "kind": "cve",
+   "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+   "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a…",
+   "date": "2026-12-11T12:00:00+00:00",
    "cvss": null,
    "sev": null,
    "platforms": []
@@ -414,15 +436,17 @@ window.ARSENAL_FEEDS = {
    ]
   },
   {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Critical ASP.NET NemesIIS Flaw Under Mass Exploitation, Impacting Over 2,200 Hosts",
-   "link": "https://thehackernews.com/2026/12/critical-aspnet-nemesiis-flaw-under.html",
-   "summary": "A newly patched critical ASP.NET vulnerability codenamed NemesIIS is proving to be quite the cyber nemesis as it comes under widespread exploitation following public disclosure. The vulnerability, tracked as CVE-2026-142748 (CVSS score: 9.8…",
-   "date": "2026-12-10T14:00:57+00:00",
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-80468",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
+   "summary": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection. This issue affects e-BAP: before 49555.",
+   "date": "2026-12-10T13:17:57.210000+00:00",
    "cvss": 9.8,
    "sev": "crit",
-   "platforms": []
+   "platforms": [
+    "web"
+   ]
   },
   {
    "source": "CISA · Advisories",
@@ -517,15 +541,13 @@ window.ARSENAL_FEEDS = {
   {
    "source": "CISA · Advisories",
    "kind": "cve",
-   "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
-   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
-   "summary": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerabilit…",
+   "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
+   "summary": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vu…",
    "date": "2026-12-10T12:00:00+00:00",
    "cvss": null,
-   "sev": "crit",
-   "platforms": [
-    "windows"
-   ]
+   "sev": null,
+   "platforms": []
   },
   {
    "source": "CERT-FR · Alertes",
@@ -543,10 +565,10 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
-   "title": "CVE-2026-147792",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792",
-   "summary": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/pub…",
-   "date": "2026-12-09T15:18:44.053000+00:00",
+   "title": "CVE-2026-149132",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149132",
+   "summary": "OmniRoute before v3.8.52 contains an OS command injection vulnerability in the ACP registry's tokenizeVersionCommand function, which allows attackers to bypass the version-probe argument restriction by using backslash-escaped sequences that…",
+   "date": "2026-12-09T22:17:56.793000+00:00",
    "cvss": 9.8,
    "sev": "crit",
    "platforms": []
@@ -554,10 +576,10 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
-   "title": "CVE-2026-147791",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147791",
-   "summary": "OpenL Studio before 7.0.0 contains an expression language injection vulnerability in TableEditorDispatcher that allows unauthenticated remote attackers to execute arbitrary code by sending a request to a path containing /tableEditor/ under…",
-   "date": "2026-12-09T15:18:43.860000+00:00",
+   "title": "CVE-2026-147792",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792",
+   "summary": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/pub…",
+   "date": "2026-12-09T15:18:44.053000+00:00",
    "cvss": 9.8,
    "sev": "crit",
    "platforms": []
@@ -615,17 +637,6 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
-   "title": "CVE-2026-147360",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147360",
-   "summary": "A vulnerability has been found in Edimax BR-6208AC 1.03/1.32. Impacted is the function formDNSProxyrules of the file /goform/formDNSProxyrules of the component POST Request Handler. The manipulation of the argument url1 leads to stack-based…",
-   "date": "2026-12-08T22:19:37.217000+00:00",
-   "cvss": 9.9,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
    "title": "CVE-2026-143944",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143944",
    "summary": "HEOS (AIOS-6) firmware before 3.139.175 does not verify the authenticity of the root filesystem contained in firmware update packages. An unauthenticated attacker with network access to the device can install a modified firmware package and…",
@@ -659,17 +670,6 @@ window.ARSENAL_FEEDS = {
   {
    "source": "CISA · Advisories",
    "kind": "cve",
-   "title": "Siemens Desigo CC, Siveillance Control",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-   "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked a…",
-   "date": "2026-12-08T12:00:00+00:00",
-   "cvss": null,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "CISA · Advisories",
-   "kind": "cve",
    "title": "CISA Malcolm",
    "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
    "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CI…",
@@ -681,9 +681,9 @@ window.ARSENAL_FEEDS = {
   {
    "source": "CISA · Advisories",
    "kind": "cve",
-   "title": "Siemens Industrial Edge",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-   "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigatio…",
+   "title": "Siemens Industrial Edge Management Pro/Virtual",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+   "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vuln…",
    "date": "2026-12-08T12:00:00+00:00",
    "cvss": null,
    "sev": null,
@@ -692,9 +692,9 @@ window.ARSENAL_FEEDS = {
   {
    "source": "CISA · Advisories",
    "kind": "cve",
-   "title": "Siemens Industrial Edge Management Pro/Virtual",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-   "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vuln…",
+   "title": "Hitachi Energy RTU500 series CMU",
+   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+   "summary": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Plea…",
    "date": "2026-12-08T12:00:00+00:00",
    "cvss": null,
    "sev": null,
@@ -782,6 +782,43 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
+   "title": "CVE-2026-133679",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133679",
+   "summary": "External Control of File Name or Path in SurveyWrapper in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with catalog create and content upload permissions to execute an uploaded FreeMarker te…",
+   "date": "2026-12-03T20:17:37.023000+00:00",
+   "cvss": 8.8,
+   "sev": "high",
+   "platforms": [
+    "linux"
+   ]
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-133677",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133677",
+   "summary": "External Control of File Name or Path in ScreenFactory in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user who can upload a file, for example through the Content Manager, and who has view access…",
+   "date": "2026-12-03T20:17:36.910000+00:00",
+   "cvss": 8.8,
+   "sev": "high",
+   "platforms": [
+    "linux"
+   ]
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-80326",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80326",
+   "summary": "Improper Preservation of Permissions vulnerability in PingIDM allows a lower privileged user to bypass field-level access controls through managed object copying. This could allow a user to obtain elevated privileges or gain unauthorized co…",
+   "date": "2026-12-02T21:18:17.590000+00:00",
+   "cvss": 9.3,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
    "title": "CVE-2026-80325",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80325",
    "summary": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control…",
@@ -799,39 +836,6 @@ window.ARSENAL_FEEDS = {
    "date": "2026-12-02T00:00:00+00:00",
    "cvss": null,
    "sev": "high",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-141511",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141511",
-   "summary": "Mongoose is an embedded web server and network library. Prior to 7.22, the Mongoose MQTT broker tutorial's mg_mqtt_next_topic() function can read two bytes beyond msg->dgram.len when a malformed MQTT SUBSCRIBE packet supplies a topic positi…",
-   "date": "2026-12-01T21:17:11.497000+00:00",
-   "cvss": 8.7,
-   "sev": "high",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-141472",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141472",
-   "summary": "Mongoose is an embedded web server and network library. Prior to 7.24, a remote unauthenticated TLS client can cause a heap out-of-bounds read in mg_tls_server_recv_hello() in src/tls_builtin.c and the generated mongoose.c when Mongoose use…",
-   "date": "2026-12-01T21:17:11.170000+00:00",
-   "cvss": 8.7,
-   "sev": "high",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-141471",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141471",
-   "summary": "Mongoose is an embedded web server and network library. From 7.17 until 7.24, Mongoose's MG_TLS_BUILTIN client in src/tls_builtin.c can accept an attacker-controlled server certificate chain when configured with a single DER CA certificate…",
-   "date": "2026-12-01T21:17:11.010000+00:00",
-   "cvss": 9.1,
-   "sev": "crit",
    "platforms": []
   },
   {
