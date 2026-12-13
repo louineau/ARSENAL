@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-12-13T04:34:47+00:00",
+ "updated": "2026-12-13T21:48:40+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -53,6 +53,17 @@ window.ARSENAL_FEEDS = {
   }
  ],
  "items": [
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "China-Linked Hackers Use Nepal-Tibet Flood Lures in Sliver Phishing Campaign Targeting Over 200",
+   "link": "https://thehackernews.com/2026/12/china-linked-hackers-use-nepal-tibet.html",
+   "summary": "A China-nexus threat actor has been observed leveraging lures related to the August 2026 Nepal-Tibet floods to target Tibetan organizations with an aim to deliver the Sliver implant. The targeted spear-phishing campaigns have been attribute…",
+   "date": "2026-12-13T06:14:43+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
   {
    "source": "The Hacker News",
    "kind": "news",
@@ -421,17 +432,26 @@ window.ARSENAL_FEEDS = {
    "platforms": []
   },
   {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Critical Fortinet Flaw Allowing Unauthenticated Code Execution Under Active Exploitation",
-   "link": "https://thehackernews.com/2026/12/critical-fortinet-flaw-allowing.html",
-   "summary": "A critical vulnerability impacting Fortinet FortiManager and FortiAnalyzer has come under active exploitation in the wild, the company has disclosed. Tracked as CVE-2026-147577 (CVSS score: 9.6), the flaw refers to a case of authentication…",
-   "date": "2026-12-10T18:44:25+00:00",
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-149309",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149309",
+   "summary": "A vulnerability was determined in D-Link DIR-868L 2.03b01. Impacted is the function SetMACFilters2 of the component HNAP. This manipulation of the argument MacAddress causes os command injection. It is possible to initiate the attack remote…",
+   "date": "2026-12-10T16:17:41.587000+00:00",
+   "cvss": 10.0,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-149437",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149437",
+   "summary": "SiYuan before 3.9.0 contains a stored cross-site scripting vulnerability that allows attackers to inject markup through an unencoded database field identifier in calendar HTML attributes. Attackers can deliver a crafted .sy.zip import whose…",
+   "date": "2026-12-10T15:18:32.310000+00:00",
    "cvss": 9.6,
    "sev": "crit",
-   "platforms": [
-    "réseau"
-   ]
+   "platforms": []
   },
   {
    "source": "NVD · CVE notés CVSS",
@@ -760,6 +780,28 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
+   "title": "CVE-2026-145038",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-145038",
+   "summary": "SiYuan 3.8.8-alpha.4 before 3.8.11 contains a stored cross-site scripting vulnerability because the unused asset cleanup dialog for encrypted notebooks does not treat imported asset names as plain text. Attackers can supply a notebook archi…",
+   "date": "2026-12-04T17:19:28.890000+00:00",
+   "cvss": 9.0,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-69515",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-69515",
+   "summary": "Improper input validation in Azure Portal allows an authorized attacker to elevate privileges over a network.",
+   "date": "2026-12-04T00:19:18.577000+00:00",
+   "cvss": 8.8,
+   "sev": "high",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
    "title": "CVE-2026-133300",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133300",
    "summary": "Incorrect authorization in Azure Center for SAP Solutions allows an unauthorized attacker to execute code over a network.",
@@ -771,62 +813,14 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
-   "title": "CVE-2026-143935",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-143935",
-   "summary": "A vulnerability has been found in Edimax BR-6208AC 1.03. This affects the function formWlbasic of the file /goform/formWlbasic of the component Web-based Configuration Interface. Such manipulation of the argument rootAPmac leads to os comma…",
-   "date": "2026-12-03T21:18:04.990000+00:00",
-   "cvss": 9.1,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-18160",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-18160",
-   "summary": "IBM Financial Transaction Manager (FTM) 4.0.6.0 through 4.0.6.0 iFix6, 4.0.7.0, 4.0.8.0, 4.0.9.0, 4.0.10.0, and 4.0.11.0 through 4.0.11.1 could allow a remote attacker to execute arbitrary code due to missing authentication for critical fun…",
-   "date": "2026-12-03T20:17:49.070000+00:00",
+   "title": "CVE-2026-118743",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-118743",
+   "summary": "Server-side request forgery in Microsoft Copilot allows an authorized attacker to elevate privileges over a network.",
+   "date": "2026-12-04T00:19:10.760000+00:00",
    "cvss": 9.6,
    "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-133741",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133741",
-   "summary": "Missing Critical Step in Authentication in LoginServices in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a user who is already authenticated by the servlet container, on installations that enable Tomcat single sign-on (securit…",
-   "date": "2026-12-03T20:17:37.620000+00:00",
-   "cvss": 8.8,
-   "sev": "high",
    "platforms": [
-    "linux"
-   ]
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-133732",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133732",
-   "summary": "Improper Neutralization of Special Elements used in an Expression Language Statement ('Expression Language Injection') in the product feature services in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authentica…",
-   "date": "2026-12-03T20:17:37.390000+00:00",
-   "cvss": 8.8,
-   "sev": "high",
-   "platforms": [
-    "linux"
-   ]
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-133731",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133731",
-   "summary": "External Control of File Name or Path in MimeTypeHtmlTemplate in Apache OFBiz 24.09 before 24.09.09 on all platforms allows a low-privileged authenticated user with Content Manager view access to read arbitrary local files, or with Content…",
-   "date": "2026-12-03T20:17:37.260000+00:00",
-   "cvss": 8.8,
-   "sev": "high",
-   "platforms": [
-    "linux"
+    "windows"
    ]
   },
   {
