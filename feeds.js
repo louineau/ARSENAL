@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-12-16T08:39:30+00:00",
+ "updated": "2026-12-16T21:09:28+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -56,6 +56,113 @@ window.ARSENAL_FEEDS = {
   {
    "source": "The Hacker News",
    "kind": "news",
+   "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
+   "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
+   "summary": "A newly disclosed flaw in the Linux kernel, called Dirty Wrap, lets an unprivileged local user gain root on affected systems. A security researcher also reported using it to escape from Docker containers to the host under certain conditions…",
+   "date": "2026-12-16T19:26:51+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": [
+    "linux"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
+   "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
+   "summary": "A critical flaw in Cisco Secure Firewall ASA and FTD software has been exploited in the wild, Cisco warned yesterday. Tracked as CVE-2026-131524 (CVSS score: 10.0), the bug could allow a remote attacker with no login access to run code as r…",
+   "date": "2026-12-16T18:49:03+00:00",
+   "cvss": 10.0,
+   "sev": "crit",
+   "platforms": [
+    "réseau"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
+   "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
+   "summary": "Germany's Federal Office for Information Security (BSI) has begun displaying a warning on the screens of Android devices infected with Keenadu, a backdoor that ships from the factory in the firmware and preinstalled apps of low-cost tablets…",
+   "date": "2026-12-16T17:00:55+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": [
+    "android"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
+   "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
+   "summary": "Attackers stole live secrets from the continuous integration (CI) systems that build and ship the Julia programming language, including 4 AWS access keys and 2 PyPI publishing tokens, the project's maintainers disclosed this week. The acces…",
+   "date": "2026-12-16T16:56:17+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "New Pendlock Rust Backdoor Runs Only on Attacker-Approved Computers to Evade Detection",
+   "link": "https://thehackernews.com/2026/12/new-pendlock-rust-backdoor-runs-only-on.html",
+   "summary": "Cybersecurity researchers have disclosed details of a new Rust backdoor called Pendlock that executes only on machines the operator has approved. The backdoor, according to Bitdefender, has been detected in two intrusions at a U.K. and an I…",
+   "date": "2026-12-16T15:16:11+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
+   "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
+   "summary": "An attacker used two Redis engineers' GitHub accounts on Monday to push secret-dumping workflows to nine of Redis's code repositories, according to two security firms. Redis confirmed the attack on December 16. Two of those workflows reache…",
+   "date": "2026-12-16T12:54:08+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": [
+    "linux"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Rebuild the planet",
+   "link": "https://thehackernews.com/2026/12/rebuild-planet.html",
+   "summary": "For the last twelve months, I’ve worried that I was overestimating how fast this would change. Every time I looked back, I’d underestimated it. I hope I’m not making that mistake again right now. Every single person and company I’ve talked…",
+   "date": "2026-12-16T11:46:04+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "GitLab Patches Critical ExifTool Flaw That Could Enable Code Execution via Crafted Images",
+   "link": "https://thehackernews.com/2026/12/gitlab-patches-critical-exiftool-flaw.html",
+   "summary": "GitLab has released security updates for Community Edition (CE) and Enterprise Edition (EE) to address a critical flaw in the Image::ExifTool library that could be exploited to execute arbitrary Perl code. The vulnerability, tracked as CVE-…",
+   "date": "2026-12-16T11:24:34+00:00",
+   "cvss": null,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Hackers Exploit CVSS 10.0 SAP NetWeaver Flaw to Target Privileged Accounts",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-sap-netweaver.html",
+   "summary": "Threat actors are actively exploiting a now-patched, maximum-severity security flaw impacting the SAP NetWeaver AS ABAP and ABAP Platform, according to Onapsis. The vulnerability in question is CVE-2026-120017 (CVSS score: 10.0), which rela…",
+   "date": "2026-12-16T10:24:02+00:00",
+   "cvss": 10.0,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
    "title": "New RandReaper UEFI Wiper Targets Israeli Defense-Linked Firm to Destroy Disk Data",
    "link": "https://thehackernews.com/2026/12/new-randreaper-uefi-wiper-targets.html",
    "summary": "A newly identified Iran-aligned threat group has been observed targeting an Israeli company with military ties using a Rust-based Unified Extensible Firmware Interface (UEFI) wiper called RandReaper with an aim to render systems inoperable.…",
@@ -87,6 +194,28 @@ window.ARSENAL_FEEDS = {
    "platforms": [
     "vmware"
    ]
+  },
+  {
+   "source": "CERT-FR · Avis",
+   "kind": "avis",
+   "title": "Vulnérabilité dans Oracle Database Server (Oracle24Shell) (16 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1739/",
+   "summary": "Une vulnérabilité a été découverte dans Oracle Database Server (Oracle24Shell). Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "date": "2026-12-16T00:00:00+00:00",
+   "cvss": null,
+   "sev": "high",
+   "platforms": []
+  },
+  {
+   "source": "CERT-FR · Avis",
+   "kind": "avis",
+   "title": "Compromission de l'environnement de développement Redis (16 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1740/",
+   "summary": "Le 14 décembre 2026, un attaquant a compromis les comptes de deux développeurs Redis et a poussé des flux de travaux malveillants dans plusieurs dépôts de l'éditeur, dont RediSearch, RedisJSON, RedisTimeSeries et le fournisseur Redis Cloud…",
+   "date": "2026-12-16T00:00:00+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
   },
   {
    "source": "The Hacker News",
@@ -122,30 +251,6 @@ window.ARSENAL_FEEDS = {
    "platforms": [
     "macos",
     "ios"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "2026 Cyber Threat Trends No SOC Can Afford to Ignore in 2027",
-   "link": "https://thehackernews.com/2026/12/2026-cyber-threat-trends-no-soc-can.html",
-   "summary": "By Q4 2026, EvilTokens and Forg365 accounted for 38.8% of tracked phishing detections in ANY.RUN’s data. Loaders also overtook infostealers in the broader 2026 rankings. For SOC teams, both shifts make it more important to establish what ha…",
-   "date": "2026-12-15T12:40:00+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Suspected AI Agent Exploits Critical Citrix NetScaler Flaw, Steals Configs in Six-Hour Attack",
-   "link": "https://thehackernews.com/2026/12/suspected-ai-agent-exploits-critical.html",
-   "summary": "An agentic threat actor is exploiting a newly patched critical security flaw impacting Citrix NetScaler Service Virtual Machine (SVM), according to Defused Cyber. The vulnerability in question is CVE-2026-141110 (CVSS score: 9.4), which all…",
-   "date": "2026-12-15T12:35:00+00:00",
-   "cvss": 9.4,
-   "sev": "crit",
-   "platforms": [
-    "réseau"
    ]
   },
   {
@@ -321,80 +426,15 @@ window.ARSENAL_FEEDS = {
    "platforms": []
   },
   {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Citizen Developer Security: Why Every Developer Needs Guardrails as the Credential Layer Expands",
-   "link": "https://thehackernews.com/2026/12/citizen-developer-security-why-every.html",
-   "summary": "TL;DR: The cheapest credential incident never happens: Rotation is slow and risky because nobody is sure what breaks. Catching a credential as it is typed or pasted takes seconds and spares everyone the cleanup. Your riskiest new developers…",
-   "date": "2026-12-15T11:00:00+00:00",
+   "source": "CERT-FR · Avis",
+   "kind": "avis",
+   "title": "Vulnérabilité dans GitLab (15 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1738/",
+   "summary": "Une vulnérabilité a été découverte dans GitLab. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "date": "2026-12-15T00:00:00+00:00",
    "cvss": null,
-   "sev": null,
+   "sev": "high",
    "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Self-Spreading Worm Exploits Critical ASP.NET RCE Flaw to Infect Microsoft IIS Servers",
-   "link": "https://thehackernews.com/2026/12/self-spreading-worm-exploits-critical.html",
-   "summary": "Cybersecurity researchers have disclosed details of a self-spreading worm that exploits the newly patched critical Microsoft ASP.NET flaw to breach vulnerable servers. The worm, according to ESET, exploits CVE-2026-142748 (CVSS score: 9.8),…",
-   "date": "2026-12-15T09:27:30+00:00",
-   "cvss": 9.8,
-   "sev": "crit",
-   "platforms": [
-    "windows"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "19 Malicious Firefox Extensions Target Corporate Banking Passwords, Cookies, and One-Time Codes",
-   "link": "https://thehackernews.com/2026/12/19-malicious-firefox-extensions-target.html",
-   "summary": "Cybersecurity researchers have discovered a set of 19 malicious add-ons for Mozilla Firefox that's designed to steal banking credentials from Banco do Brasil corporate customers. The add-ons, available on the official add-ons site, pose as…",
-   "date": "2026-12-15T08:46:42+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": [
-    "web"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Microsoft 365 Flaw Let Attackers Spoof Over 100 Brands and Bypass Email Authentication",
-   "link": "https://thehackernews.com/2026/12/microsoft-365-flaw-let-attackers-spoof.html",
-   "summary": "Attackers impersonated over 100 trusted brands, including GitHub, Cisco, Accenture, Hilton, American Airlines, and UBS, in a months-long malicious campaign that abused Microsoft 365 to bypass email authentication checks and land on users' i…",
-   "date": "2026-12-14T17:01:55+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": [
-    "windows",
-    "réseau"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Police Seize Over 300 Servers and Domains, €3 Million in Akira Ransomware Takedown",
-   "link": "https://thehackernews.com/2026/12/police-seize-over-300-servers-and.html",
-   "summary": "An international law enforcement operation dubbed Dystopia has announced the takedown of infrastructure operated by Akira, a notorious ransomware group responsible for hundreds of victims globally and hundreds of millions of dollars in exto…",
-   "date": "2026-12-14T16:52:05+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "⚡ Recap: Microsoft IIS 0-Day, iPhone Spyware, Crypto Wallet Implants, Fake AI Tools and More",
-   "link": "https://thehackernews.com/2026/12/recap-microsoft-iis-0-day-iphone.html",
-   "summary": "A lot of security advice boils down to checking who sent you something. This week, that wouldn't have helped much. Attackers used a plugin’s own notice board to spread malicious code. A cloud service asked an AI assistant to send over priva…",
-   "date": "2026-12-14T15:37:39+00:00",
-   "cvss": null,
-   "sev": "crit",
-   "platforms": [
-    "windows",
-    "ios"
-   ]
   },
   {
    "source": "NVD · CVE notés CVSS",
@@ -404,17 +444,6 @@ window.ARSENAL_FEEDS = {
    "summary": "A vulnerability was detected in TRENDnet TEW-635BRM 1.00.1C. Affected is the function vi_save of the file setup.cgi. Performing a manipulation of the argument savetopath/outlog_Display results in file inclusion. It is possible to initiate t…",
    "date": "2026-12-14T13:17:53.780000+00:00",
    "cvss": 9.9,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Researchers Identify Kryptos Logic as Supplier of Zero-Days Used in Predator Spyware Attacks",
-   "link": "https://thehackernews.com/2026/12/researchers-identify-kryptos-logic-as.html",
-   "summary": "Kryptos Logic, a U.S. security company, supplied the zero-day exploits that Intellexa's Predator spyware used to break into phones from at least 2021 to 2024, Amnesty International's Security Lab and the investigative newsroom Lighthouse Re…",
-   "date": "2026-12-14T13:16:33+00:00",
-   "cvss": null,
    "sev": "crit",
    "platforms": []
   },
@@ -445,7 +474,7 @@ window.ARSENAL_FEEDS = {
    "kind": "actu",
    "title": "Bulletin d'actualité CERTFR-2026-ACT-052 (14 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/actualite/CERTFR-2026-ACT-052/",
-   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadreExploi…",
+   "summary": "Ce bulletin d'actualité du CERT-FR revient sur les vulnérabilités significatives de la semaine passée pour souligner leurs criticités. Il ne remplace pas l'analyse de l'ensemble des avis et alertes publiés par le CERT-FR dans le cadre d'une…",
    "date": "2026-12-14T00:00:00+00:00",
    "cvss": null,
    "sev": null,
@@ -620,45 +649,6 @@ window.ARSENAL_FEEDS = {
    ]
   },
   {
-   "source": "CERT-FR · Avis",
-   "kind": "avis",
-   "title": "Multiples vulnérabilités dans le noyau Linux d'Ubuntu (11 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1733/",
-   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux d'Ubuntu. Elles permettent à un attaquant de provoquer une exécution de code arbitraire, un déni de service et un problème de sécurité non spécifié par l'éditeur.",
-   "date": "2026-12-11T00:00:00+00:00",
-   "cvss": null,
-   "sev": "high",
-   "platforms": [
-    "linux"
-   ]
-  },
-  {
-   "source": "CERT-FR · Avis",
-   "kind": "avis",
-   "title": "Multiples vulnérabilités dans le noyau Linux de SUSE (11 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1734/",
-   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de SUSE. Certaines d'entre elles permettent à un attaquant de provoquer une élévation de privilèges, une atteinte à la confidentialité des données et une atteinte à l'intég…",
-   "date": "2026-12-11T00:00:00+00:00",
-   "cvss": null,
-   "sev": "high",
-   "platforms": [
-    "linux"
-   ]
-  },
-  {
-   "source": "CERT-FR · Avis",
-   "kind": "avis",
-   "title": "Multiples vulnérabilités dans le noyau Linux de Red Hat (11 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1735/",
-   "summary": "De multiples vulnérabilités ont été découvertes dans le noyau Linux de Red Hat. Certaines d'entre elles permettent à un attaquant de provoquer une exécution de code arbitraire à distance, une élévation de privilèges et un déni de service à…",
-   "date": "2026-12-11T00:00:00+00:00",
-   "cvss": null,
-   "sev": "high",
-   "platforms": [
-    "linux"
-   ]
-  },
-  {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
    "title": "CVE-2026-139933",
@@ -726,7 +716,7 @@ window.ARSENAL_FEEDS = {
    "kind": "alerte",
    "title": "[MàJ] Multiples vulnérabilités dans Microsoft .NET et Windows IIS (09 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-020/",
-   "summary": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est obligatoire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 1…",
+   "summary": "[Mise à jour du 14 décembre 2026] Microsoft insiste sur le fait qu'un redémarrage de Windows (pas uniquement du serveur IIS) est nécessaire pour la prise en compte du correctif pour la vulnérabilité CVE-2026-105519 [3]. **[Mise à jour du 11…",
    "date": "2026-12-09T00:00:00+00:00",
    "cvss": null,
    "sev": "high",
