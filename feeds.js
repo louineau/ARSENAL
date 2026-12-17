@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-12-16T21:09:28+00:00",
+ "updated": "2026-12-17T05:59:47+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -128,6 +128,19 @@ window.ARSENAL_FEEDS = {
    ]
   },
   {
+   "source": "CISA · Advisories",
+   "kind": "cve",
+   "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multipl…",
+   "date": "2026-12-16T12:00:00+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": [
+    "macos"
+   ]
+  },
+  {
    "source": "The Hacker News",
    "kind": "news",
    "title": "Rebuild the planet",
@@ -252,6 +265,17 @@ window.ARSENAL_FEEDS = {
     "macos",
     "ios"
    ]
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-151623",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151623",
+   "summary": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploitation of th…",
+   "date": "2026-12-15T12:20:19.733000+00:00",
+   "cvss": 10.0,
+   "sev": "crit",
+   "platforms": []
   },
   {
    "source": "CISA · Advisories",
@@ -415,14 +439,25 @@ window.ARSENAL_FEEDS = {
    "platforms": []
   },
   {
-   "source": "CISA · Advisories",
+   "source": "NVD · CVE notés CVSS",
    "kind": "cve",
-   "title": "Siemens SIMATIC S7 PLCs Web Server",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
-   "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices…",
-   "date": "2026-12-15T12:00:00+00:00",
-   "cvss": null,
-   "sev": "high",
+   "title": "CVE-2026-151621",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151621",
+   "summary": "A weakness has been identified in Belkin F7D4301 1.00.30. This issue affects some unknown processing of the component HTTP Web Management Server. This manipulation causes missing authentication. The attack may be initiated remotely. The exp…",
+   "date": "2026-12-15T10:20:06.320000+00:00",
+   "cvss": 10.0,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-151616",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151616",
+   "summary": "A vulnerability has been found in D-Link DIR-651 1.10NA B02. Affected is the function callback_ccp_get_set of the file /get_set.ccp of the component ncc. Such manipulation of the argument loginInfo_Password_1.1.1.0.0 leads to incorrect auth…",
+   "date": "2026-12-15T10:20:04.557000+00:00",
+   "cvss": 9.9,
+   "sev": "crit",
    "platforms": []
   },
   {
@@ -434,6 +469,17 @@ window.ARSENAL_FEEDS = {
    "date": "2026-12-15T00:00:00+00:00",
    "cvss": null,
    "sev": "high",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-151302",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
+   "summary": "A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This issue affects some unknown processing of the component httpd. The manipulation of the argument logoUrl leads to os command injection. The attack may be initiated remotely.…",
+   "date": "2026-12-14T22:19:19.650000+00:00",
+   "cvss": 10.0,
+   "sev": "crit",
    "platforms": []
   },
   {
@@ -478,39 +524,6 @@ window.ARSENAL_FEEDS = {
    "date": "2026-12-14T00:00:00+00:00",
    "cvss": null,
    "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-150724",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150724",
-   "summary": "A vulnerability was determined in D-Link E15 1.20. This vulnerability affects the function nf_handle_time of the file /bin/httpd of the component DHMAPI. This manipulation of the argument NTPServer causes os command injection. Remote exploi…",
-   "date": "2026-12-13T16:17:47.020000+00:00",
-   "cvss": 9.1,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-130877",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-130877",
-   "summary": "A flaw was found in external-secrets-operator. This issue allows privilege escalation when an authenticated user with permissions to manage secret resources configures provider settings that force the controller to send its internal service…",
-   "date": "2026-12-12T19:19:44.563000+00:00",
-   "cvss": 9.9,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-150649",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150649",
-   "summary": "Letta through 0.16.8 contains an insecure default configuration in compose.yaml that exposes the letta_db PostgreSQL superuser on port 5432 with default letta/letta credentials. Remote unauthenticated attackers can log in to read and modify…",
-   "date": "2026-12-12T17:19:23.550000+00:00",
-   "cvss": 9.8,
-   "sev": "crit",
    "platforms": []
   },
   {
@@ -644,19 +657,6 @@ window.ARSENAL_FEEDS = {
    "date": "2026-12-11T00:00:00+00:00",
    "cvss": null,
    "sev": "high",
-   "platforms": [
-    "windows"
-   ]
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-139933",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-139933",
-   "summary": "Improper verification of cryptographic signature in Microsoft Teams SDK allows an unauthorized attacker to perform spoofing over a network.",
-   "date": "2026-12-10T22:20:31.810000+00:00",
-   "cvss": 9.1,
-   "sev": "crit",
    "platforms": [
     "windows"
    ]
