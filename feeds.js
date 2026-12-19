@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-12-19T12:22:30+00:00",
+ "updated": "2026-12-19T21:25:35+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -537,6 +537,17 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
+   "title": "CVE-2026-127505",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127505",
+   "summary": "Vulnerability in the Oracle Autonomous Database Serverless product of Oracle Autonomous Database Serverless (component: ADBS Docker Image). Supported versions that are affected are 26.9.4.1-26ai and 26.9.4.2. Easily exploitable vulnerabilit…",
+   "date": "2026-12-15T22:19:24.353000+00:00",
+   "cvss": 9.1,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
    "title": "CVE-2026-127470",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127470",
    "summary": "Vulnerability in the Oracle Forms product of Oracle Fusion Middleware (component: Forms Services, C/S, Charmode). Supported versions that are affected are 12.2.1.19.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged at…",
@@ -667,6 +678,30 @@ window.ARSENAL_FEEDS = {
    "platforms": []
   },
   {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-151770",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151770",
+   "summary": "Dolibarr ERP CRM before 24.0.3 contains an incorrect authorization vulnerability in the updatecss action of htdocs/website/index.php allowing users without writephp permission to rewrite .htaccess. Attackers with website write access can in…",
+   "date": "2026-12-14T19:18:34.950000+00:00",
+   "cvss": 8.8,
+   "sev": "high",
+   "platforms": [
+    "web"
+   ]
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-150226",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150226",
+   "summary": "image-size prior to 2.1.0 contains a denial of service vulnerability in the PNM parser, where the header handlers decode the entire input as a string, split it into lines, and consume them with repeated Array.prototype.shift() calls. Becaus…",
+   "date": "2026-12-14T19:18:10.890000+00:00",
+   "cvss": 8.7,
+   "sev": "high",
+   "platforms": []
+  },
+  {
    "source": "CERT-FR · Avis",
    "kind": "avis",
    "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
@@ -686,6 +721,17 @@ window.ARSENAL_FEEDS = {
    "date": "2026-12-14T00:00:00+00:00",
    "cvss": null,
    "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-150494",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150494",
+   "summary": "Source review identified potential unauthorized OAuthClient lifecycle operations in the reviewed RHODS/OpenDataHub Operator. An annotated Secret in a tenant namespace can cause its SecretGenerator to create an OAuthClient with tenant-contro…",
+   "date": "2026-12-12T00:17:53.923000+00:00",
+   "cvss": 8.8,
+   "sev": "high",
    "platforms": []
   },
   {
@@ -754,19 +800,6 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
-   "title": "CVE-2026-149763",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149763",
-   "summary": "Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulnerability in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server via a RestartMessage. Attackers can obtain a log_id, reconnect with a Restart…",
-   "date": "2026-12-10T19:21:45.380000+00:00",
-   "cvss": 8.7,
-   "sev": "high",
-   "platforms": [
-    "linux"
-   ]
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
    "title": "CVE-2026-80468",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
    "summary": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection. This issue affects e-BAP: before 49555.",
@@ -789,39 +822,6 @@ window.ARSENAL_FEEDS = {
    "platforms": [
     "réseau"
    ]
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-147496",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147496",
-   "summary": "Wazuh API from 4.0.0 before 4.14.10 contains an authorization bypass vulnerability in the RBAC engine that allows attackers to gain privileged roles because run_as role-mapping rules strip the trailing regex anchor and use prefix matching.…",
-   "date": "2026-12-09T20:24:12.067000+00:00",
-   "cvss": 8.8,
-   "sev": "high",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-148718",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-148718",
-   "summary": "plist (npm) versions 5.0.1 through 5.1.1 contain a denial-of-service vulnerability in the binary property list parser where the offset table is validated for bounds but not for duplicate entries, allowing multiple distinct object indices to…",
-   "date": "2026-12-09T15:19:00.630000+00:00",
-   "cvss": 8.7,
-   "sev": "high",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-147792",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-147792",
-   "summary": "OpenL Studio from 5.26.0 before 7.0.0 contains a code injection vulnerability in the anonymous Excel comparison endpoint that allows unauthenticated remote attackers to execute arbitrary code by uploading a crafted workbook to POST /web/pub…",
-   "date": "2026-12-09T15:18:44.053000+00:00",
-   "cvss": 9.8,
-   "sev": "crit",
-   "platforms": []
   },
   {
    "source": "CERT-FR · Alertes",
