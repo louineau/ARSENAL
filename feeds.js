@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-12-18T22:06:01+00:00",
+ "updated": "2026-12-19T05:22:40+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -753,13 +753,15 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
-   "title": "CVE-2026-142364",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-142364",
-   "summary": "InHand Networks ER805 prior to 2.0.30 contains an OS command injection vulnerability in the VXLAN configuration function that allows authenticated attackers to execute arbitrary commands as root. Attackers can append a newline and shell syn…",
-   "date": "2026-12-10T15:18:00.133000+00:00",
-   "cvss": 8.6,
+   "title": "CVE-2026-149763",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-149763",
+   "summary": "Sudo 1.9.8 through 1.9.17p2 contains a NULL pointer dereference vulnerability in sudo_logsrvd that allows unauthenticated remote attackers to crash the log server via a RestartMessage. Attackers can obtain a log_id, reconnect with a Restart…",
+   "date": "2026-12-10T19:21:45.380000+00:00",
+   "cvss": 8.7,
    "sev": "high",
-   "platforms": []
+   "platforms": [
+    "linux"
+   ]
   },
   {
    "source": "NVD · CVE notés CVSS",
