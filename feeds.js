@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-12-20T12:28:48+00:00",
+ "updated": "2026-12-20T21:42:09+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -537,6 +537,28 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
+   "title": "CVE-2026-127581",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127581",
+   "summary": "Vulnerability in the Oracle Hospitality OPERA 5 Property Services product of Oracle Hospitality Applications (component: Opera Servlet). Supported versions that are affected are 5.6.27.0-5.6.27.9 and 5.6.28.0-5.6.28.3. Easily exploitable vu…",
+   "date": "2026-12-15T22:19:36.483000+00:00",
+   "cvss": 9.0,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-127506",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506",
+   "summary": "Vulnerability in the Oracle Text component of Oracle Database Server. Supported versions that are affected are 19.3-19.33, 21.3-21.24 and 23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session…",
+   "date": "2026-12-15T22:19:24.523000+00:00",
+   "cvss": 9.9,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
    "title": "CVE-2026-127505",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127505",
    "summary": "Vulnerability in the Oracle Autonomous Database Serverless product of Oracle Autonomous Database Serverless (component: ADBS Docker Image). Supported versions that are affected are 26.9.4.1-26ai and 26.9.4.2. Easily exploitable vulnerabilit…",
@@ -603,12 +625,23 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
-   "title": "CVE-2026-152749",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152749",
-   "summary": "A privilege escalation flaw was found in the Security Profiles Operator (SPO) when installed through Operator Lifecycle Manager v0 (OLMv0) on clusters where OLMv0 role aggregation is enabled. Through the role-aggregation behavior described…",
-   "date": "2026-12-15T16:19:07.413000+00:00",
-   "cvss": 9.9,
-   "sev": "crit",
+   "title": "CVE-2026-114936",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-114936",
+   "summary": "Vulnerability in the Enterprise Manager for Miscellaneous Plug-ins product of Oracle Enterprise Manager (component: JBoss EAP Plug-in). The supported version that is affected is 24.1.1.0.0. Easily exploitable vulnerability allows low privil…",
+   "date": "2026-12-15T22:19:10.843000+00:00",
+   "cvss": 8.8,
+   "sev": "high",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-114922",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-114922",
+   "summary": "Vulnerability in the Enterprise Manager for Miscellaneous Plug-ins product of Oracle Enterprise Manager (component: WebSphere AS Plug-in). The supported version that is affected is 24.1.1.0.0. Easily exploitable vulnerability allows low pri…",
+   "date": "2026-12-15T22:19:10.660000+00:00",
+   "cvss": 8.8,
+   "sev": "high",
    "platforms": []
   },
   {
@@ -691,17 +724,6 @@ window.ARSENAL_FEEDS = {
    ]
   },
   {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-150226",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150226",
-   "summary": "image-size prior to 2.1.0 contains a denial of service vulnerability in the PNM parser, where the header handlers decode the entire input as a string, split it into lines, and consume them with repeated Array.prototype.shift() calls. Becaus…",
-   "date": "2026-12-14T19:18:10.890000+00:00",
-   "cvss": 8.7,
-   "sev": "high",
-   "platforms": []
-  },
-  {
    "source": "CERT-FR · Avis",
    "kind": "avis",
    "title": "Multiples vulnérabilités dans Xen (14 décembre 2026)",
@@ -721,17 +743,6 @@ window.ARSENAL_FEEDS = {
    "date": "2026-12-14T00:00:00+00:00",
    "cvss": null,
    "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-150494",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150494",
-   "summary": "Source review identified potential unauthorized OAuthClient lifecycle operations in the reviewed RHODS/OpenDataHub Operator. An annotated Secret in a tenant namespace can cause its SecretGenerator to create an OAuthClient with tenant-contro…",
-   "date": "2026-12-12T00:17:53.923000+00:00",
-   "cvss": 8.8,
-   "sev": "high",
    "platforms": []
   },
   {
@@ -795,19 +806,6 @@ window.ARSENAL_FEEDS = {
    "sev": "high",
    "platforms": [
     "linux"
-   ]
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-80468",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-80468",
-   "summary": "Improper neutralization of special elements used in an SQL command ('SQL injection') vulnerability in Talentsoft Yazılım e-BAP allows SQL Injection. This issue affects e-BAP: before 49555.",
-   "date": "2026-12-10T13:17:57.210000+00:00",
-   "cvss": 9.8,
-   "sev": "crit",
-   "platforms": [
-    "web"
    ]
   },
   {
