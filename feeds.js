@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-12-21T15:37:27+00:00",
+ "updated": "2026-12-22T00:43:31+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -53,6 +53,55 @@ window.ARSENAL_FEEDS = {
   }
  ],
  "items": [
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
+   "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
+   "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the att…",
+   "date": "2026-12-21T18:53:31+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": [
+    "windows",
+    "réseau"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
+   "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
+   "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the…",
+   "date": "2026-12-21T18:33:29+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
+   "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
+   "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins wi…",
+   "date": "2026-12-21T18:09:44+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": [
+    "android"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
+   "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
+   "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky i…",
+   "date": "2026-12-21T17:56:57+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
   {
    "source": "The Hacker News",
    "kind": "news",
@@ -192,17 +241,6 @@ window.ARSENAL_FEEDS = {
    "platforms": []
   },
   {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Critical LiteLLM Proxy Flaws Enable Admin Takeover and AI Provider API Key Theft",
-   "link": "https://thehackernews.com/2026/12/critical-litellm-proxy-flaws-enable.html",
-   "summary": "Flaws in the LiteLLM proxy could let a caller with any valid key take full administrative control of the gateway and read the secrets it holds, including AI provider keys and its master key, the project's maintainers disclosed today in five…",
-   "date": "2026-12-18T12:02:23+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
    "source": "CISA · Advisories",
    "kind": "cve",
    "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
@@ -213,44 +251,6 @@ window.ARSENAL_FEEDS = {
    "sev": null,
    "platforms": [
     "web"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Suspected Iranian Hackers Use Fake Atlantic Council and CBS News Sites to Deliver Backdoors",
-   "link": "https://thehackernews.com/2026/12/suspected-iranian-hackers-use-fake.html",
-   "summary": "A suspected Iranian cyber espionage campaign has leveraged fake Atlantic Council and CBS News pages to host macOS and Windows backdoors, according to new findings from Iru. It's assessed that the goal of the campaign is to target think-tank…",
-   "date": "2026-12-18T11:37:38+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": [
-    "windows",
-    "macos"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "How to Prove Your AI Guardrails Stop Real Attacks",
-   "link": "https://thehackernews.com/2026/12/how-to-prove-your-ai-guardrails-stop.html",
-   "summary": "Security teams test their firewalls, EDR systems, and email gateways on a schedule, because experience has taught them that a configured control is not necessarily an effective one. The controls around AI applications haven't progressed to…",
-   "date": "2026-12-18T11:25:19+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Apache Traffic Server Patches 39 Vulnerabilities, Including Two CVSS 3.1 Flaws Scoring 10.0",
-   "link": "https://thehackernews.com/2026/12/apache-traffic-server-patches-39.html",
-   "summary": "The Apache Software Foundation has fixed 39 security flaws in Apache Traffic Server, an open-source caching proxy that sits in front of websites and content delivery networks. Two of the most serious let an attacker slip hidden requests pas…",
-   "date": "2026-12-18T11:13:35+00:00",
-   "cvss": 3.1,
-   "sev": "low",
-   "platforms": [
-    "linux"
    ]
   },
   {
@@ -540,17 +540,6 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
-   "title": "CVE-2026-127581",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127581",
-   "summary": "Vulnerability in the Oracle Hospitality OPERA 5 Property Services product of Oracle Hospitality Applications (component: Opera Servlet). Supported versions that are affected are 5.6.27.0-5.6.27.9 and 5.6.28.0-5.6.28.3. Easily exploitable vu…",
-   "date": "2026-12-15T22:19:36.483000+00:00",
-   "cvss": 9.0,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
    "title": "CVE-2026-127506",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506",
    "summary": "Vulnerability in the Oracle Text component of Oracle Database Server. Supported versions that are affected are 19.3-19.33, 21.3-21.24 and 23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session…",
@@ -590,6 +579,17 @@ window.ARSENAL_FEEDS = {
    "date": "2026-12-15T22:19:17.867000+00:00",
    "cvss": 9.1,
    "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-127437",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127437",
+   "summary": "Vulnerability in the Oracle SOA Suite product of Oracle Fusion Middleware (component: Enterprise Scheduling System). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged…",
+   "date": "2026-12-15T22:19:14.613000+00:00",
+   "cvss": 8.8,
+   "sev": "high",
    "platforms": []
   },
   {
@@ -705,6 +705,17 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
+   "title": "CVE-2026-151898",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151898",
+   "summary": "BaaRai ARTEX before 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to run shell commands in the panel container by steering worker models to call the unsandboxed Norma Monitor tool. Attackers can plant prompt ins…",
+   "date": "2026-12-14T22:19:23.417000+00:00",
+   "cvss": 9.3,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
    "title": "CVE-2026-151302",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
    "summary": "A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This issue affects some unknown processing of the component httpd. The manipulation of the argument logoUrl leads to os command injection. The attack may be initiated remotely.…",
@@ -712,19 +723,6 @@ window.ARSENAL_FEEDS = {
    "cvss": 10.0,
    "sev": "crit",
    "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-151770",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151770",
-   "summary": "Dolibarr ERP CRM before 24.0.3 contains an incorrect authorization vulnerability in the updatecss action of htdocs/website/index.php allowing users without writephp permission to rewrite .htaccess. Attackers with website write access can in…",
-   "date": "2026-12-14T19:18:34.950000+00:00",
-   "cvss": 8.8,
-   "sev": "high",
-   "platforms": [
-    "web"
-   ]
   },
   {
    "source": "CERT-FR · Avis",
@@ -879,7 +877,7 @@ window.ARSENAL_FEEDS = {
    "kind": "alerte",
    "title": "Multiples vulnérabilités dans Mitel MiCollab et MiVoice Business Solution Virtual Instance (02 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-018/",
-   "summary": "**[Mise à jour du 03 décembre 2026]** Le 02 décembre 2026, Mitel a publié un avis de sécurité concernant un risque critique. L'éditeur indique que des nouvelles vulnérabilités, sans identifiants CVE, affectant MiCollab et MiVoice Business S…",
+   "summary": "**[Mise à jour du 21 décembre 2026]** Le 17 décembre 2026, Mitel a mis à jour son bulletin de sécurité MISA-2026-0015 dans lequel il mentionne les versions de correctif à appliquer aux logiciels vulnérables ainsi que les identifiants et le…",
    "date": "2026-12-02T00:00:00+00:00",
    "cvss": null,
    "sev": "high",
@@ -1074,9 +1072,9 @@ window.ARSENAL_FEEDS = {
   {
    "source": "Exploit-DB",
    "kind": "exploit",
-   "title": "[webapps] Open eClass 3.15 - Remote Code Execution (RCE)",
+   "title": "[webapps] GUnet Open eClass 3.15 - Remote Code Execution (RCE)",
    "link": "https://www.exploit-db.com/exploits/52698",
-   "summary": "Open eClass 3.15 - Remote Code Execution (RCE)",
+   "summary": "GUnet Open eClass 3.15 - Remote Code Execution (RCE)",
    "date": "2026-10-21T00:00:00+00:00",
    "cvss": null,
    "sev": "high",
