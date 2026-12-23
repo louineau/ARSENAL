@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-12-23T06:09:30+00:00",
+ "updated": "2026-12-23T13:56:42+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -56,6 +56,101 @@ window.ARSENAL_FEEDS = {
   {
    "source": "The Hacker News",
    "kind": "news",
+   "title": "DNSSEC Flaw Let Attackers Trick Major DNS Resolvers Into Authenticating Forged Answers",
+   "link": "https://thehackernews.com/2026/12/dnssec-flaw-let-attackers-trick-major.html",
+   "summary": "A flaw in DNSSEC validation allowed three widely used DNS resolvers, BIND, Knot Resolver, and PowerDNS Recursor, to return forged addresses for nonexistent names and mark the answers as authenticated. An attacker needed only a DNSSEC-signed…",
+   "date": "2026-12-23T12:56:04+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
+   "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
+   "summary": "The Linux kernel project announced 548 CVEs in a single day yesterday, 71% more than in the previous two weeks combined. Among them is a 14-year-old flaw in the TUN network driver that allows an unprivileged local user to read kernel memory…",
+   "date": "2026-12-23T12:16:48+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": [
+    "linux"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
+   "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
+   "summary": "Credentials exposed in last week's breach of Redis's development systems have been used to gain unauthorized access, the company said yesterday. It has restricted the access it found, is still seeing attempts to use the exposed credentials,…",
+   "date": "2026-12-23T12:09:21+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Why Helpdesk Verification Has to Work Both Ways",
+   "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
+   "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist a…",
+   "date": "2026-12-23T11:43:04+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
+   "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
+   "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the…",
+   "date": "2026-12-23T11:41:17+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": [
+    "ios"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
+   "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
+   "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hire…",
+   "date": "2026-12-23T10:00:46+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+   "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+   "summary": "WhatsApp has begun rolling out hybrid post-quantum protection for the end-to-end encryption of one-on-one chats on mobile and the web, parent company Meta said on Monday. The upgrade pairs the existing encryption with newer methods designed…",
+   "date": "2026-12-23T08:21:46+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+   "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+   "summary": "Attackers who gained access to customers' Microsoft environments using credentials stolen from Ivanti's cloud service desk created their own secrets for other applications there and signed in with them, Microsoft said. That means replacing…",
+   "date": "2026-12-23T08:06:55+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": [
+    "windows",
+    "réseau"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
    "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
    "link": "https://thehackernews.com/2026/12/hacker-breaches-w3c-via-critical-html.html",
    "summary": "The World Wide Web Consortium (W3C), the web standards organization, has reset every account password after an attacker broke into its network through its public HTML validator and copied its store of hashed account passwords, the organizat…",
@@ -82,7 +177,7 @@ window.ARSENAL_FEEDS = {
    "kind": "news",
    "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
    "link": "https://thehackernews.com/2026/12/hackers-abuse-pymilvus-release-pipeline.html",
-   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, SafeDep, Socket, and S…",
+   "summary": "Cybersecurity researchers have disclosed a software supply chain attack targeting PyMilvus, the official Python SDK for Zilliz's open-source Milvus vector database. According to reports from Aikido, Endor Labs, JFrog, OX Security, SafeDep,…",
    "date": "2026-12-22T14:53:38+00:00",
    "cvss": null,
    "sev": "high",
@@ -149,45 +244,6 @@ window.ARSENAL_FEEDS = {
    "platforms": []
   },
   {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
-   "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
-   "summary": "Apple on Monday released a new version of iOS and iPadOS to address a security flaw that it said may have been exploited in sophisticated attacks. The vulnerability, tracked as CVE-2026-145459 (CVSS score: 7.0), impacts MobileBackup and cou…",
-   "date": "2026-12-22T02:39:40+00:00",
-   "cvss": 7.0,
-   "sev": "high",
-   "platforms": [
-    "macos",
-    "ios"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-   "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-   "summary": "Microsoft on Monday disclosed details of an artificial intelligence (AI)-assisted campaign that has targeted Ivanti's service principals and application integrations created under Entra ID tenants since December 19, 2026. The campaign is be…",
-   "date": "2026-12-22T02:28:11+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": [
-    "windows",
-    "réseau"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-   "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-   "summary": "Marketing automation platform Click (formerly ClickDimensions) has taken its service offline amid reports of \"unauthorized abuse\" of customer application secrets. \"As a precautionary measure, we have temporarily taken our platform offline w…",
-   "date": "2026-12-22T02:26:28+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
    "source": "CERT-FR · Avis",
    "kind": "avis",
    "title": "Vulnérabilité dans PingIdentity PingAM (22 décembre 2026)",
@@ -232,68 +288,6 @@ window.ARSENAL_FEEDS = {
    "cvss": null,
    "sev": null,
    "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Ivanti Takes Cloud ITSM Offline After Attackers Use Stolen Credentials to Access Microsoft 365",
-   "link": "https://thehackernews.com/2026/12/ivanti-takes-cloud-itsm-offline-after.html",
-   "summary": "Ivanti has suspended its cloud-hosted IT Service Management (ITSM) service after attackers accessed a database of credentials that customers shared with the platform, the company said in a customer advisory. Credentials harvested in the att…",
-   "date": "2026-12-21T18:53:31+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": [
-    "windows",
-    "réseau"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "ShinyHunters Suspect Accused of Plotting to Kill Former Google Researcher and Ex-Group Member",
-   "link": "https://thehackernews.com/2026/12/shinyhunters-suspect-accused-of.html",
-   "summary": "A suspected ShinyHunters hacker tried to have two people killed, Dutch prosecutors said in court today: a researcher who investigated the data theft group at Google, and one of the group's own former members. They named the targets for the…",
-   "date": "2026-12-21T18:33:29+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Researcher Chains RCS Attachment Flaw to Zero-Click Code Execution in Google Messages",
-   "link": "https://thehackernews.com/2026/12/researcher-chains-rcs-attachment-flaw.html",
-   "summary": "A flaw in Google Messages could let an attacker run code inside the app on an Android phone through RCS messages, without the phone's owner tapping or opening anything, security researcher Gabriele Digregorio has shown. The attack begins wi…",
-   "date": "2026-12-21T18:09:44+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": [
-    "android"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Suspected Silver Fox Hackers Target Belarus With ValleyRAT in Telegram Phishing Attacks",
-   "link": "https://thehackernews.com/2026/12/suspected-silver-fox-hackers-target.html",
-   "summary": "A threat actor known for primarily attacking Asian countries and Russia has been observed targeting Belarus, suggesting a possible expansion of the group's victimology footprint. The activity, observed by Russian security vendor Kaspersky i…",
-   "date": "2026-12-21T17:56:57+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "⚡ Recap: WeChat 0-Click, Microsoft 365 Spoofing, Redis Hack, AI Passcode Guessing and More",
-   "link": "https://thehackernews.com/2026/12/recap-wechat-0-click-microsoft-365.html",
-   "summary": "Somewhere in an old database, a security bug survived for 24 years. That's a long time for something nobody wants to find. And now that it's public, people are already poking at it. The newer stuff isn't much more reassuring. A job intervie…",
-   "date": "2026-12-21T15:10:41+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": [
-    "windows"
-   ]
   },
   {
    "source": "CISA · Advisories",
