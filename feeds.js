@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-12-24T14:06:42+00:00",
+ "updated": "2026-12-24T23:01:13+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -56,6 +56,39 @@ window.ARSENAL_FEEDS = {
   {
    "source": "The Hacker News",
    "kind": "news",
+   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
+   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
+   "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-…",
+   "date": "2026-12-24T16:02:30+00:00",
+   "cvss": null,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
+   "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
+   "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio…",
+   "date": "2026-12-24T14:09:37+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
+   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
+   "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For sever…",
+   "date": "2026-12-24T14:06:20+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
    "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
    "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
    "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involve…",
@@ -97,6 +130,17 @@ window.ARSENAL_FEEDS = {
    "date": "2026-12-24T05:48:28+00:00",
    "cvss": null,
    "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "CERT-FR · Alertes",
+   "kind": "alerte",
+   "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
+   "summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnéra…",
+   "date": "2026-12-24T00:00:00+00:00",
+   "cvss": null,
+   "sev": "high",
    "platforms": []
   },
   {
@@ -213,41 +257,6 @@ window.ARSENAL_FEEDS = {
    "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
    "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Mov…",
    "date": "2026-12-23T12:00:00+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Why Helpdesk Verification Has to Work Both Ways",
-   "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-   "summary": "A Teams message arrives from \"IT Service Desk.\" Teams marks the sender as external, but the request sounds routine. There's a problem with the employee's mailbox, and IT needs a quick remote session to fix it. Could they open Quick Assist a…",
-   "date": "2026-12-23T11:43:04+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-   "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-   "summary": "A cluster of nine news sites in the U.A.E., Turkey, Argentina, Venezuela, Nigeria, and Georgia has been observed serving the Coruna and DarkSword exploit chains. This includes the website of Khaleej Times (\"khaleejtimes[.]com\"), one of the…",
-   "date": "2026-12-23T11:41:17+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": [
-    "ios"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-   "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-   "summary": "The attacker who broke into Scylla Cloud last week got back in on Saturday, using stolen credentials that ScyllaDB had already deleted from its Jenkins build server, according to NebuSec, the incident response firm the database company hire…",
-   "date": "2026-12-23T10:00:46+00:00",
    "cvss": null,
    "sev": null,
    "platforms": []
@@ -621,6 +630,28 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
+   "title": "CVE-2026-127583",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127583",
+   "summary": "Vulnerability in the Oracle Hyperion Calculation Manager product of Oracle Hyperion (component: Rules). The supported version that is affected is 11.2.26. Easily exploitable vulnerability allows low privileged attacker with network access v…",
+   "date": "2026-12-15T22:19:36.800000+00:00",
+   "cvss": 9.9,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-127581",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127581",
+   "summary": "Vulnerability in the Oracle Hospitality OPERA 5 Property Services product of Oracle Hospitality Applications (component: Opera Servlet). Supported versions that are affected are 5.6.27.0-5.6.27.9 and 5.6.28.0-5.6.28.3. Easily exploitable vu…",
+   "date": "2026-12-15T22:19:36.483000+00:00",
+   "cvss": 9.0,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
    "title": "CVE-2026-127506",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127506",
    "summary": "Vulnerability in the Oracle Text component of Oracle Database Server. Supported versions that are affected are 19.3-19.33, 21.3-21.24 and 23.4.0-23.26.4. Easily exploitable vulnerability allows low privileged attacker having Create Session…",
@@ -665,10 +696,10 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
-   "title": "CVE-2026-127442",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127442",
-   "summary": "Vulnerability in the Oracle Business Process Management Suite product of Oracle Fusion Middleware (component: Human Workflow). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low p…",
-   "date": "2026-12-15T22:19:15.440000+00:00",
+   "title": "CVE-2026-127455",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127455",
+   "summary": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows low privileged atta…",
+   "date": "2026-12-15T22:19:17.553000+00:00",
    "cvss": 8.8,
    "sev": "high",
    "platforms": []
@@ -676,10 +707,21 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
-   "title": "CVE-2026-127437",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127437",
-   "summary": "Vulnerability in the Oracle SOA Suite product of Oracle Fusion Middleware (component: Enterprise Scheduling System). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.0.0. Easily exploitable vulnerability allows low privileged…",
-   "date": "2026-12-15T22:19:14.613000+00:00",
+   "title": "CVE-2026-127450",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127450",
+   "summary": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows low privileged atta…",
+   "date": "2026-12-15T22:19:16.710000+00:00",
+   "cvss": 8.8,
+   "sev": "high",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-127445",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-127445",
+   "summary": "Vulnerability in the Oracle Internet Directory product of Oracle Fusion Middleware (component: OID LDAP Server). Supported versions that are affected are 12.2.1.4.0 and 14.1.2.1.0. Easily exploitable vulnerability allows low privileged atta…",
+   "date": "2026-12-15T22:19:15.910000+00:00",
    "cvss": 8.8,
    "sev": "high",
    "platforms": []
@@ -720,17 +762,6 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
-   "title": "CVE-2026-114936",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-114936",
-   "summary": "Vulnerability in the Enterprise Manager for Miscellaneous Plug-ins product of Oracle Enterprise Manager (component: JBoss EAP Plug-in). The supported version that is affected is 24.1.1.0.0. Easily exploitable vulnerability allows low privil…",
-   "date": "2026-12-15T22:19:10.843000+00:00",
-   "cvss": 8.8,
-   "sev": "high",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
    "title": "CVE-2026-152638",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-152638",
    "summary": "EDM115 unzip-bot before 7.4.1 contains a path traversal vulnerability in the thumbrename rename callback that lets Telegram users move files outside their download directory. Attackers can reply with crafted filenames passed unsanitized to…",
@@ -757,28 +788,6 @@ window.ARSENAL_FEEDS = {
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151623",
    "summary": "A vulnerability was detected in Linksys E2500 2.0.00.001. The affected element is an unknown function of the component httpd. Performing a manipulation of the argument http_passwd results in missing authentication. Remote exploitation of th…",
    "date": "2026-12-15T12:20:19.733000+00:00",
-   "cvss": 10.0,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-151898",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151898",
-   "summary": "BaaRai ARTEX before 0.7.2 contains a sandbox escape vulnerability that allows remote attackers to run shell commands in the panel container by steering worker models to call the unsandboxed Norma Monitor tool. Attackers can plant prompt ins…",
-   "date": "2026-12-14T22:19:23.417000+00:00",
-   "cvss": 9.3,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-151302",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151302",
-   "summary": "A vulnerability was identified in Tenda W18E 16.01.0.23(5258). This issue affects some unknown processing of the component httpd. The manipulation of the argument logoUrl leads to os command injection. The attack may be initiated remotely.…",
-   "date": "2026-12-14T22:19:19.650000+00:00",
    "cvss": 10.0,
    "sev": "crit",
    "platforms": []
@@ -1202,19 +1211,6 @@ window.ARSENAL_FEEDS = {
    "platforms": []
   },
   {
-   "source": "Exploit-DB",
-   "kind": "exploit",
-   "title": "[webapps] WordPress 7.0.2 - Path Travesal",
-   "link": "https://www.exploit-db.com/exploits/52690",
-   "summary": "WordPress 7.0.2 - Path Travesal",
-   "date": "2026-10-01T00:00:00+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": [
-    "web"
-   ]
-  },
-  {
    "source": "CERT-FR · Alertes",
    "kind": "alerte",
    "title": "Multiples vulnérabilités dans Citrix NetScaler ADC et Gateway (28 septembre 2026)",
@@ -1226,17 +1222,6 @@ window.ARSENAL_FEEDS = {
    "platforms": [
     "réseau"
    ]
-  },
-  {
-   "source": "CERT-FR · Alertes",
-   "kind": "alerte",
-   "title": "Vulnérabilité dans Metabase (10 septembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-010/",
-   "summary": "Le 06 août 2026, Metabase a publié un avis de sécurité concernant une vulnérabilité critique permettant à un attaquant non authentifié de provoquer une injection SQL (SQLi) dans la base de donnée de l'application Metabase. Cette injection S…",
-   "date": "2026-09-10T00:00:00+00:00",
-   "cvss": null,
-   "sev": "crit",
-   "platforms": []
   }
  ]
 };
