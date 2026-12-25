@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-12-24T23:01:13+00:00",
+ "updated": "2026-12-25T06:15:58+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
