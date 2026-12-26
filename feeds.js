@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-12-26T13:18:03+00:00",
+ "updated": "2026-12-26T21:57:44+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -354,6 +354,30 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
+   "title": "CVE-2026-156530",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156530",
+   "summary": "OpenPanel before 3.38.0 contains a sandbox escape vulnerability in the webhook JavaScript template validator that allows project members with write access to execute host-realm code. Attackers can shadow globalThis and Reflect via callback…",
+   "date": "2026-12-21T15:38:29.290000+00:00",
+   "cvss": 9.9,
+   "sev": "crit",
+   "platforms": [
+    "web"
+   ]
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-156347",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156347",
+   "summary": "A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The affected element is the function parse_upgserver_info of the file /bin/cloudupdate_check of the component cloudupdate_check. The manipulation of the argument magi…",
+   "date": "2026-12-21T15:38:22.393000+00:00",
+   "cvss": 9.6,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
    "title": "CVE-2026-156338",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156338",
    "summary": "A vulnerability has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This affects the function setPortForwardRules in the library /lib/cste_modules/firewall.so of the component Firewall. Such manipulation of the argument Comment leads…",
@@ -498,12 +522,34 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
+   "title": "CVE-2026-150239",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150239",
+   "summary": "rsyncwrapper versions prior to 4.0.0 contain an OS command injection vulnerability in lib/rsyncwrapper.js. The library always assembles the rsync invocation as a single command string and executes it through a shell, using /bin/sh -c on POS…",
+   "date": "2026-12-17T20:18:15.223000+00:00",
+   "cvss": 9.2,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
    "title": "CVE-2026-138442",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
    "summary": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected in…",
    "date": "2026-12-17T20:18:10.357000+00:00",
    "cvss": 10.0,
    "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-141284",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141284",
+   "summary": "IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation.",
+   "date": "2026-12-17T18:18:25.823000+00:00",
+   "cvss": 8.8,
+   "sev": "high",
    "platforms": []
   },
   {
@@ -516,6 +562,19 @@ window.ARSENAL_FEEDS = {
    "cvss": 9.8,
    "sev": "crit",
    "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2025-71500",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-71500",
+   "summary": "Graphviz before 16.1.1 contains a heap-based buffer overflow in the ortho edge router, where make_new_monotone_poly writes past fixed four-element vnext and vpos arrays. Attackers can supply a crafted DOT graph with splines=ortho and extrem…",
+   "date": "2026-12-17T15:21:16.227000+00:00",
+   "cvss": 8.5,
+   "sev": "high",
+   "platforms": [
+    "réseau"
+   ]
   },
   {
    "source": "CISA · Advisories",
@@ -725,63 +784,6 @@ window.ARSENAL_FEEDS = {
    "date": "2026-12-17T00:00:00+00:00",
    "cvss": null,
    "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-41638",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-41638",
-   "summary": "A privilege escalation vulnerability exists in the S03apps functionality of Econolite Cobalt 03.02.20. A specially crafted file can lead to privilege escalation. An attacker can upload a malicious file to trigger this vulnerability.",
-   "date": "2026-12-16T21:22:33.987000+00:00",
-   "cvss": 8.8,
-   "sev": "high",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-33562",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-33562",
-   "summary": "An authorization bypass vulnerability exists in the asc3app IsLocalhostCheck functionality of Econolite Cobalt 03.02.20. A specially crafted SNMP request can lead to increased privileges. An attacker can spoof an IP address to trigger this…",
-   "date": "2026-12-16T21:22:31.710000+00:00",
-   "cvss": 8.8,
-   "sev": "high",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-32793",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-32793",
-   "summary": "A privilege escalation vulnerability exists in the S02prescript functionality of Econolite Cobalt 03.02.20. A specially crafted .zip file can lead to privilege escalation. An attacker can upload a malicious file to trigger this vulnerabilit…",
-   "date": "2026-12-16T21:22:31.433000+00:00",
-   "cvss": 8.8,
-   "sev": "high",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-28706",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-28706",
-   "summary": "An unsafe default password exists for the Linux root user of Econolite Cobalt 03.02.20. Successful recovery of `/etc/shadow` enables an attacker to crack the cryptographically weak password hash to the root account, shared across devices. A…",
-   "date": "2026-12-16T21:22:31.093000+00:00",
-   "cvss": 9.1,
-   "sev": "crit",
-   "platforms": [
-    "linux"
-   ]
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-151754",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-151754",
-   "summary": "Improper neutralization of special elements used in an OS command in a mail log-related web endpoint in Barracuda Email Security Gateway builds before 9.4.0.033 allows unauthenticated remote attackers to execute operating-system commands wi…",
-   "date": "2026-12-16T21:22:07.210000+00:00",
-   "cvss": 9.8,
-   "sev": "crit",
    "platforms": []
   },
   {
