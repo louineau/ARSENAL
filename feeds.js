@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-12-27T13:29:13+00:00",
+ "updated": "2026-12-27T22:23:17+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -292,6 +292,28 @@ window.ARSENAL_FEEDS = {
    "platforms": []
   },
   {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-156354",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156354",
+   "summary": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been publi…",
+   "date": "2026-12-22T13:19:22.483000+00:00",
+   "cvss": 10.0,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-156339",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156339",
+   "summary": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This impacts the function setIPv6LanCfg.set_DhcpSParam in the library /lib/cste_modules/ipv6.so. Performing a manipulation of the argument interfacenameds results in stack…",
+   "date": "2026-12-22T13:19:21.017000+00:00",
+   "cvss": 9.1,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
    "source": "CISA · Advisories",
    "kind": "cve",
    "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
@@ -448,12 +470,45 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
+   "title": "CVE-2026-155651",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155651",
+   "summary": "pdf-reader through 2.16.0 contains an infinite loop vulnerability in PDF::Reader::Filter::Depredict#tiff_depredict that allows attackers to hang parsing by supplying non-positive /Columns or /Colors values. Attackers can craft a small PDF w…",
+   "date": "2026-12-18T13:18:02.733000+00:00",
+   "cvss": 8.7,
+   "sev": "high",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-155599",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155599",
+   "summary": "VoidAuth through 1.19.4 contains an authentication bypass vulnerability that allows attackers to skip TOTP multi-factor authentication by enrolling passkeys through password-reset endpoints. Attackers holding a victim's password-reset link…",
+   "date": "2026-12-18T13:18:00.597000+00:00",
+   "cvss": 9.1,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
    "title": "CVE-2026-155597",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155597",
    "summary": "ZITADEL from 4.15.2 before 4.20.8 contains a privilege escalation vulnerability that allows organization administrators to impersonate users in other organizations by creating service users with a chosen existing user ID. Attackers can supp…",
    "date": "2026-12-18T13:18:00.193000+00:00",
    "cvss": 9.6,
    "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-155593",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155593",
+   "summary": "ZITADEL from 4.0.0 before 4.20.8 contains an unauthenticated information disclosure vulnerability in the /saml/v2/attribute endpoint that answers SAML attribute queries without checking the requester. Attackers knowing a login name and any…",
+   "date": "2026-12-18T13:17:59.390000+00:00",
+   "cvss": 8.7,
+   "sev": "high",
    "platforms": []
   },
   {
@@ -517,63 +572,6 @@ window.ARSENAL_FEEDS = {
    "sev": "high",
    "platforms": [
     "linux"
-   ]
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-150239",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-150239",
-   "summary": "rsyncwrapper versions prior to 4.0.0 contain an OS command injection vulnerability in lib/rsyncwrapper.js. The library always assembles the rsync invocation as a single command string and executes it through a shell, using /bin/sh -c on POS…",
-   "date": "2026-12-17T20:18:15.223000+00:00",
-   "cvss": 9.2,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-138442",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-138442",
-   "summary": "ServiceNow has remediated a sandbox escape security issue that was identified in the ServiceNow AI Platform. This issue could enable an unauthenticated user to bypass script sandbox restrictions and execute arbitrary code on the affected in…",
-   "date": "2026-12-17T20:18:10.357000+00:00",
-   "cvss": 10.0,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-141284",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-141284",
-   "summary": "IBM Langflow OSS 1.0.0 through 1.13.4 could allow a remote authenticated attacker to execute arbitrary code due to improper control of code generation.",
-   "date": "2026-12-17T18:18:25.823000+00:00",
-   "cvss": 8.8,
-   "sev": "high",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-133146",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-133146",
-   "summary": "An improper validation vulnerability exists within default, unhardened self-hosted platform deployments of PingAM (including deployments where PingIDM is configured for user management, as well as ForgeOps deployments) when self-service reg…",
-   "date": "2026-12-17T16:18:20.400000+00:00",
-   "cvss": 9.8,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2025-71500",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2025-71500",
-   "summary": "Graphviz before 16.1.1 contains a heap-based buffer overflow in the ortho edge router, where make_new_monotone_poly writes past fixed four-element vnext and vpos arrays. Attackers can supply a crafted DOT graph with splines=ortho and extrem…",
-   "date": "2026-12-17T15:21:16.227000+00:00",
-   "cvss": 8.5,
-   "sev": "high",
-   "platforms": [
-    "réseau"
    ]
   },
   {
