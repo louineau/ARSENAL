@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-12-27T22:23:17+00:00",
+ "updated": "2026-12-28T06:48:59+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -53,6 +53,66 @@ window.ARSENAL_FEEDS = {
   }
  ],
  "items": [
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
+   "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
+   "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the re…",
+   "date": "2026-12-28T05:46:55+00:00",
+   "cvss": null,
+   "sev": "crit",
+   "platforms": [
+    "linux",
+    "web"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
+   "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
+   "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs…",
+   "date": "2026-12-28T04:34:56+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
+   "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
+   "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were alrea…",
+   "date": "2026-12-28T04:16:20+00:00",
+   "cvss": null,
+   "sev": "crit",
+   "platforms": [
+    "linux"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
+   "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
+   "summary": "Attackers can run code on HaloPSA servers without signing in by using an exploit chain published yesterday that includes working proof-of-concept code, according to the researcher who developed it and the security companies that reviewed hi…",
+   "date": "2026-12-28T03:49:24+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
+   "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
+   "summary": "Opening a specially crafted text file in a vulnerable version of terminal Vim can run operating system commands with the privileges of the person who opened it, the Vim project warned yesterday. The editor's strict modeline setting, which l…",
+   "date": "2026-12-28T03:04:29+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
   {
    "source": "The Hacker News",
    "kind": "news",
@@ -176,63 +236,6 @@ window.ARSENAL_FEEDS = {
    "platforms": [
     "linux"
    ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Google Uncovers Linux Backdoor Hidden in Anacron Package Shipped with Ubuntu and Debian",
-   "link": "https://thehackernews.com/2026/12/google-uncovers-linux-backdoor-hidden.html",
-   "summary": "Cybersecurity researchers have disclosed details of a backdoor inserted into Debian's anacron that's capable of running a small, preselected payload with root privileges. The modification, which originally occurred in December 2025, affects…",
-   "date": "2026-12-25T05:46:28+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": [
-    "linux"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
-   "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
-   "summary": "PaperCut has warned that threat actors are actively exploiting multiple zero-day vulnerabilities in internet-facing instances of its NG/MF print management software through what it describes as artificial intelligence (AI)-generated, multi-…",
-   "date": "2026-12-24T16:02:30+00:00",
-   "cvss": null,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-   "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-   "summary": "The card stealer that was discovered last month on dozens of U.S. newspaper checkout pages has been identified as a single deployment that's part of a much broader operation that spans more than 300 payment pages in eight countries. Guardio…",
-   "date": "2026-12-24T14:09:37+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
-   "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
-   "summary": "A few government websites in Australia are getting Christmas off. Some even have a date and time to be back at work. The people suspected of hijacking a newsroom's confidential tip line seem to have kept regular office hours, too. For sever…",
-   "date": "2026-12-24T14:06:20+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
-   "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
-   "summary": "Cybersecurity researchers have disclosed details of a coordinated campaign that's abusing Hugging Face repositories to devise various ways to target artificial intelligence (AI) model infrastructure. According to JFrog, the campaign involve…",
-   "date": "2026-12-24T09:24:19+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
   },
   {
    "source": "CERT-FR · Alertes",
@@ -448,6 +451,17 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
+   "title": "CVE-2026-155809",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155809",
+   "summary": "qcadoo MES before 3.2.3 contains a missing authorization vulnerability in the plugin installer of the qcadoo framework, where the performDownload.html action of PluginManagmentUrlController has no role check and the security configuration r…",
+   "date": "2026-12-18T20:19:17.067000+00:00",
+   "cvss": 8.8,
+   "sev": "high",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
    "title": "CVE-2026-155111",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155111",
    "summary": "A vulnerability in the Audio, Web and Video Conferencing (AWV) component of Mitel MiCollab through 10.3 (10.3.0.18) could allow an unauthenticated attacker to execute pre-staged malicious content due to an insecure web server configuration.…",
@@ -470,13 +484,15 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
-   "title": "CVE-2026-155651",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155651",
-   "summary": "pdf-reader through 2.16.0 contains an infinite loop vulnerability in PDF::Reader::Filter::Depredict#tiff_depredict that allows attackers to hang parsing by supplying non-positive /Columns or /Colors values. Attackers can craft a small PDF w…",
-   "date": "2026-12-18T13:18:02.733000+00:00",
-   "cvss": 8.7,
-   "sev": "high",
-   "platforms": []
+   "title": "CVE-2026-155645",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155645",
+   "summary": "phpxmlrpc before 4.11.7 contains a PHP code injection vulnerability in Wrapper::buildWrapMethodSource that allows malicious XML-RPC servers to execute code by supplying unescaped method names. Attackers controlling or intercepting a server…",
+   "date": "2026-12-18T14:18:13.127000+00:00",
+   "cvss": 9.2,
+   "sev": "crit",
+   "platforms": [
+    "web"
+   ]
   },
   {
    "source": "NVD · CVE notés CVSS",
@@ -498,17 +514,6 @@ window.ARSENAL_FEEDS = {
    "date": "2026-12-18T13:18:00.193000+00:00",
    "cvss": 9.6,
    "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-155593",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155593",
-   "summary": "ZITADEL from 4.0.0 before 4.20.8 contains an unauthenticated information disclosure vulnerability in the /saml/v2/attribute endpoint that answers SAML attribute queries without checking the requester. Attackers knowing a login name and any…",
-   "date": "2026-12-18T13:17:59.390000+00:00",
-   "cvss": 8.7,
-   "sev": "high",
    "platforms": []
   },
   {
