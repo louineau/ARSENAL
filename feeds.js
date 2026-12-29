@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2026-12-29T07:17:10+00:00",
+ "updated": "2026-12-29T20:03:32+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -53,6 +53,115 @@ window.ARSENAL_FEEDS = {
   }
  ],
  "items": [
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
+   "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
+   "summary": "Google on Tuesday disclosed that an unknown attacker exploited a flaw involving an employee credential to breach a testing environment and steal copies of Gemini 4 Hydrogen and Carbon code. The cyber intrusion, which took place on December…",
+   "date": "2026-12-29T16:11:48+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Anthropic Removes Hidden Claude Desktop Fingerprinting Module, Disables Similar Android and iOS Code",
+   "link": "https://thehackernews.com/2026/12/anthropic-removes-hidden-claude-desktop.html",
+   "summary": "Anthropic on Tuesday said it has removed an \"intrusive module\" that was quietly slipped into the Claude Desktop app, and that it plans to remove similar code from its Android and iOS apps. In a statement posted today, the artificial intelli…",
+   "date": "2026-12-29T16:11:45+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": [
+    "android",
+    "ios"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "QEMU VM Escape Flaw Forces VPS Power Cycles as Hosting Provider Warns Reboots Aren't Enough",
+   "link": "https://thehackernews.com/2026/12/qemu-vm-escape-flaw-forces-vps-power.html",
+   "summary": "Customers of the German hosting provider netcup must switch their virtual servers off and back on to apply a fix for a high-severity flaw in QEMU, the virtualization software running underneath them. The flaw can allow an attacker with admi…",
+   "date": "2026-12-29T16:07:53+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "New \"BunkerBuster\" Linux Kernel Flaw Lets Attackers Reach Services Blocked by IPv6 Firewall Rules",
+   "link": "https://thehackernews.com/2026/12/new-bunkerbuster-linux-kernel-flaw-lets.html",
+   "summary": "A flaw in the Linux kernel can let traffic from the public IPv6 internet reach an SSH service that the server's own firewall blocks, researchers at Ikotas Labs, a security research firm, demonstrated yesterday. The flaw, called BunkerBuster…",
+   "date": "2026-12-29T12:46:39+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": [
+    "linux",
+    "réseau"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Laravel Livewire Patches Critical Flaw That Could Let Unauthenticated Attackers Execute PHP Code",
+   "link": "https://thehackernews.com/2026/12/laravel-livewire-patches-critical-flaw.html",
+   "summary": "Livewire, a full-stack framework for Laravel, has released patches for a critical security flaw that, if successfully exploited, could result in remote code execution. The vulnerability, which does not have a CVE identifier, is tracked by t…",
+   "date": "2026-12-29T12:31:15+00:00",
+   "cvss": null,
+   "sev": "crit",
+   "platforms": [
+    "web"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "A Defensive Framework to Mitigate Agentic Attacks",
+   "link": "https://thehackernews.com/2026/12/a-defensive-framework-to-mitigate.html",
+   "summary": "The intrusion attack no longer needs a person Attackers now hand the whole intrusion to software. Agentic offensive frameworks give AI agents a goal and a set of ordinary hacking tools. The agents scan, try, read the result and try again, d…",
+   "date": "2026-12-29T12:15:11+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "CISA Warns of Active Attacks Exploiting SonicWall, Movable Type, and Rocket Software Flaws",
+   "link": "https://thehackernews.com/2026/12/cisa-warns-of-active-exploitation-of.html",
+   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Monday added three security flaws impacting Six Apart Movable Type, SonicWall Secure Mobile Access 1000 (SMA 1000) series appliances, and Rocket Software Rocket Terminal Em…",
+   "date": "2026-12-29T12:03:05+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": [
+    "réseau"
+   ]
+  },
+  {
+   "source": "CISA · Advisories",
+   "kind": "cve",
+   "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+   "link": "https://www.cisa.gov/news-events/alerts/2026/12/29/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+   "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2020-15175 Teclib GLPI Files or Directories Accessible to External Parties Vulnerability CVE-2026-5…",
+   "date": "2026-12-29T12:00:00+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+   "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+   "summary": "A maximum-severity security flaw impacting ByteDance UI-TARS, an open-source artificial intelligence (AI) agent, has come under active exploitation in the wild. The vulnerability, tracked as CVE-2026-81735 (CVSS score: 10.0), is a case of m…",
+   "date": "2026-12-29T07:50:25+00:00",
+   "cvss": 10.0,
+   "sev": "crit",
+   "platforms": []
+  },
   {
    "source": "The Hacker News",
    "kind": "news",
@@ -139,65 +248,6 @@ window.ARSENAL_FEEDS = {
    "platforms": []
   },
   {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
-   "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
-   "summary": "Cover up the first half of a few stories this week and try to guess how the attackers got in. Someone's been digging through the board's emails for bank details. Would you have guessed a bug in the tool that checks the code on web pages? Or…",
-   "date": "2026-12-28T17:00:39+00:00",
-   "cvss": null,
-   "sev": "crit",
-   "platforms": [
-    "ios"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
-   "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
-   "summary": "Cybersecurity researchers have disclosed details of a cybersecurity campaign in which an unknown threat actor has been observed attempting to target artificial intelligence (AI) infrastructure with an aim to steal credentials and compromise…",
-   "date": "2026-12-28T16:27:40+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-   "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-   "summary": "Unknown threat actors managed to push nine malicious versions of a Python library named adalflow over a span of two hours to push a credential stealer, according to findings from StepSecurity. The incident, which took place on December 24,…",
-   "date": "2026-12-28T16:09:24+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-   "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-   "summary": "Cybersecurity researchers have disclosed details of a sophisticated malware campaign dubbed CryRaster that employs three seemingly harmless npm packages to distribute a Windows remote access trojan (RAT). The malware kit, according to SafeD…",
-   "date": "2026-12-28T16:04:50+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": [
-    "windows"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-   "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-   "summary": "Google on Sunday said it has started rolling out safeguards into its latest Gemini artificial intelligence (AI) models to prevent them from being used to crack widely-used cryptographic schemes, following similar moves by Anthropic and Open…",
-   "date": "2026-12-28T15:47:05+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
    "source": "CISA · Advisories",
    "kind": "cve",
    "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
@@ -209,55 +259,6 @@ window.ARSENAL_FEEDS = {
    "platforms": [
     "réseau"
    ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-   "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-   "summary": "A critical flaw in the Cacti network monitoring tool lets someone with no login create a permanent administrator account, a researcher has found. The bypass works only where nginx hands requests to PHP-FPM without first checking that the re…",
-   "date": "2026-12-28T05:46:55+00:00",
-   "cvss": null,
-   "sev": "crit",
-   "platforms": [
-    "linux",
-    "web"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-   "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-   "summary": "An unidentified intruder accessed a limited number of Vibe sandboxes in early November, the French company Mistral AI told affected customers in an email last week. The sandboxes are temporary cloud workspaces where its Vibe assistant runs…",
-   "date": "2026-12-28T04:34:56+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-   "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-   "summary": "A critical flaw in the Apache ActiveMQ Classic message broker can allow an attacker to run code without logging in on any installation that keeps a WebSocket connector enabled and reachable. The fixed releases, 5.19.13 and 6.4.1, were alrea…",
-   "date": "2026-12-28T04:16:20+00:00",
-   "cvss": null,
-   "sev": "crit",
-   "platforms": [
-    "linux"
-   ]
-  },
-  {
-   "source": "CERT-FR · Avis",
-   "kind": "avis",
-   "title": "Vulnérabilité dans Forgejo (28 décembre 2026)",
-   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
-   "summary": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
-   "date": "2026-12-28T00:00:00+00:00",
-   "cvss": null,
-   "sev": "high",
-   "platforms": []
   },
   {
    "source": "CERT-FR · Avis",
@@ -282,11 +283,22 @@ window.ARSENAL_FEEDS = {
    "platforms": []
   },
   {
+   "source": "CERT-FR · Avis",
+   "kind": "avis",
+   "title": "Vulnérabilité dans Forgejo (28 décembre 2026)",
+   "link": "https://www.cert.cyber.gouv.fr/avis/CERTFR-2026-AVI-1754/",
+   "summary": "Une vulnérabilité a été découverte dans Forgejo. Elle permet à un attaquant de provoquer une exécution de code arbitraire à distance.",
+   "date": "2026-12-28T00:00:00+00:00",
+   "cvss": null,
+   "sev": "high",
+   "platforms": []
+  },
+  {
    "source": "CERT-FR · Alertes",
    "kind": "alerte",
-   "title": "Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
+   "title": "[Màj] Multiples vulnérabilités dans les produits Papercut (24 décembre 2026)",
    "link": "https://www.cert.cyber.gouv.fr/alerte/CERTFR-2026-ALE-025/",
-   "summary": "Le 24 décembre 2026, l'éditeur PaperCut a publié une annonce anticipée d'une mise à jour de sécurité importante des produits PaperCut NG et MF, planifiée le 29 décembre 2026. Les identifiants CVE ainsi que les détails techniques des vulnéra…",
+   "summary": "**[Mise à jour du 29 décembre 2026]** Le 29 décembre 2026, PaperCut a annoncé la disponibilité des versions correctives. L'éditeur a publié un bulletin de sécurité dans lequel il mentionne les étapes pour effectuer la mise à jour, les ident…",
    "date": "2026-12-24T00:00:00+00:00",
    "cvss": null,
    "sev": "high",
@@ -731,17 +743,6 @@ window.ARSENAL_FEEDS = {
    "date": "2026-12-17T12:00:00+00:00",
    "cvss": null,
    "sev": "high",
-   "platforms": []
-  },
-  {
-   "source": "CISA · Advisories",
-   "kind": "cve",
-   "title": "Netis Systems MW5360",
-   "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
-   "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis S…",
-   "date": "2026-12-17T12:00:00+00:00",
-   "cvss": null,
-   "sev": null,
    "platforms": []
   },
   {
@@ -1215,9 +1216,9 @@ window.ARSENAL_FEEDS = {
   {
    "source": "Exploit-DB",
    "kind": "exploit",
-   "title": "[webapps] TigerGraph_Community_Edition 4.2.4 - Arbitrary File write",
+   "title": "[webapps] TigerGraph_Community_Edition 4.2.4 - Arbitrary File Write",
    "link": "https://www.exploit-db.com/exploits/52691",
-   "summary": "TigerGraph_Community_Edition 4.2.4 - Arbitrary File write",
+   "summary": "TigerGraph_Community_Edition 4.2.4 - Arbitrary File Write",
    "date": "2026-10-01T00:00:00+00:00",
    "cvss": null,
    "sev": null,
