@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2027-01-01T07:04:38+00:00",
+ "updated": "2027-01-01T19:56:40+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -53,6 +53,63 @@ window.ARSENAL_FEEDS = {
   }
  ],
  "items": [
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
+   "link": "https://thehackernews.com/2027/01/ai-powered-autonomous-pentesting-in.html",
+   "summary": "Over the past few years, as frontier AI labs have fundamentally changed how vulnerabilities are discovered and how defenders do their daily work, autonomous penetration testing has become a critical part of enterprise security strategies. A…",
+   "date": "2027-01-01T11:30:00+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "ProjectDiscovery’s Own AI Agents Push Credential-Stealing Code Into Nuclei Templates",
+   "link": "https://thehackernews.com/2027/01/projectdiscoverys-own-ai-agents-push.html",
+   "summary": "ProjectDiscovery, which is known for its Nuclei open-source vulnerability scanner, acknowledged it had its own \"Hugging Face moment\" after artificial intelligence (AI) agents associated with its Neo autonomous AI security platform targeted…",
+   "date": "2027-01-01T11:20:28+00:00",
+   "cvss": null,
+   "sev": "high",
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Anthropic Admits Sharing Claude Chat Titles With Fraud Detection Firm for 2.5 Years",
+   "link": "https://thehackernews.com/2027/01/anthropic-admits-sharing-claude-chat.html",
+   "summary": "Anthropic has confirmed that it \"unintentionally\" transmitted chat, project, and artifact titles to fraud prevention platform Sift for over two years, days after it removed a fingerprinting module from its Claude Desktop app. \"We recently d…",
+   "date": "2027-01-01T10:32:44+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+   "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+   "summary": "Foxit has disclosed that it has been the target of a coordinated cyber attack targeting its systems, including Foxit Admin Console, following reports of mass malicious sign-ins to FoxIT PDF SSO applications. \"Attackers exploited a cross-ten…",
+   "date": "2027-01-01T07:02:29+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": [
+    "windows"
+   ]
+  },
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+   "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+   "summary": "Business process automation platform Zapier has disclosed a security incident involving customer records and configuration data. The company said an unauthorized third-party used a Zapier team member's account to gain access to Looker, its…",
+   "date": "2027-01-01T06:54:38+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": []
+  },
   {
    "source": "The Hacker News",
    "kind": "news",
@@ -183,30 +240,6 @@ window.ARSENAL_FEEDS = {
    "platforms": []
   },
   {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-   "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-   "summary": "A mass exploitation campaign has targeted thousands of Citrix NetScaler endpoints using a now-patched authentication bypass vulnerability, according to new findings from SOCRadar. The activity, which took place on December 24, 2026, scanned…",
-   "date": "2026-12-30T15:18:58+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": [
-    "réseau"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-   "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-   "summary": "UniFi has released security updates to address 10 security flaws in UniFi OS, including critical bugs that could be exploited to expose sensitive information and bypass authentication. The list of critical- and high-severity flaws is below…",
-   "date": "2026-12-30T15:07:26+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
    "source": "CISA · Advisories",
    "kind": "cve",
    "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
@@ -218,39 +251,25 @@ window.ARSENAL_FEEDS = {
    "platforms": []
   },
   {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "New macOS RPG Stealer Poses as Chrome Update to Steal Passwords and Hijack Browser Sessions",
-   "link": "https://thehackernews.com/2026/12/new-macos-rpg-stealer-poses-as-chrome.html",
-   "summary": "Cybersecurity researchers have disclosed a new macOS information stealer named RPG Stealer that masquerades as a Google Chrome updater and can harvest a wide range of data from compromised Macs. According to Jamf Threat Labs, the malware ca…",
-   "date": "2026-12-30T11:42:48+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": [
-    "macos",
-    "web"
-   ]
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "Thousands of iPhones Infected With Malware That Reads C2 Addresses Hidden in Brand Logos",
-   "link": "https://thehackernews.com/2026/12/thousands-of-iphones-infected-with.html",
-   "summary": "An active campaign has been observed using stolen images of well-known logos to conceal the command-and-control (C2) servers of a data stealer that has infected thousands of iPhones across more than 90 countries and territories in late Dece…",
-   "date": "2026-12-30T07:57:59+00:00",
-   "cvss": null,
-   "sev": null,
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-161581",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161581",
+   "summary": "A vulnerability was identified in Mercury B360G 1.0.5 Build 20241220 Rel.16619. Impacted is the function uhttpdSetPassword of the component Dms Web Management Daemon. The manipulation of the argument Password leads to incorrect authorizatio…",
+   "date": "2026-12-30T00:19:15.360000+00:00",
+   "cvss": 10.0,
+   "sev": "crit",
    "platforms": []
   },
   {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-   "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-   "summary": "The U.S. Cybersecurity and Infrastructure Security Agency (CISA) on Tuesday placed four vulnerabilities affecting Teclib GLPI, pluginsGLPI, CAREL boss supervisors, and Nu.Validator to its Known Exploited Vulnerabilities (KEV) catalog, citin…",
-   "date": "2026-12-30T05:18:45+00:00",
-   "cvss": null,
-   "sev": null,
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-161538",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161538",
+   "summary": "A flaw has been found in Star Micronics TSP100 up to 20261202. Affected by this issue is some unknown functionality of the component Telnet Service/Web Management Interface. This manipulation causes hard-coded credentials. The attack can be…",
+   "date": "2026-12-30T00:19:14.583000+00:00",
+   "cvss": 10.0,
+   "sev": "crit",
    "platforms": []
   },
   {
@@ -289,6 +308,54 @@ window.ARSENAL_FEEDS = {
    ]
   },
   {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-161531",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161531",
+   "summary": "A vulnerability was determined in TRENDnet TEW-673GRU 1.00B40. The affected element is an unknown function of the component httpd HNAP handler. This manipulation causes missing authorization. Remote exploitation of the attack is possible. T…",
+   "date": "2026-12-29T23:18:09.977000+00:00",
+   "cvss": 10.0,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-162065",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-162065",
+   "summary": "jiuwenswarm through 0.2.11 contains a missing authentication vulnerability in the JiuwenBox sandbox server, which listens on all interfaces and skips token checks when JIUWENBOX_API_TOKEN is unset. Unauthenticated attackers can call the /ap…",
+   "date": "2026-12-29T19:25:53.527000+00:00",
+   "cvss": 9.8,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-157840",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157840",
+   "summary": "In the Linux kernel, the following vulnerability has been resolved: ipv4: ignore ICMP errors for IPv6 sockets that never send IPv4 tcp_v4_err() and udp_err() look up the socket that sent the quoted packet by its IPv4 address fields, and can…",
+   "date": "2026-12-29T12:19:22.647000+00:00",
+   "cvss": 9.8,
+   "sev": "crit",
+   "platforms": [
+    "linux"
+   ]
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-157741",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157741",
+   "summary": "In the Linux kernel, the following vulnerability has been resolved: xdp: Size zero-copy skbs from the data, not the frame size xdp_build_skb_from_zc() gives the skb head the frame size of the XSk buffer, with the skb shared info at its end.…",
+   "date": "2026-12-29T12:19:10.943000+00:00",
+   "cvss": 9.8,
+   "sev": "crit",
+   "platforms": [
+    "linux"
+   ]
+  },
+  {
    "source": "CISA · Advisories",
    "kind": "cve",
    "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
@@ -298,6 +365,43 @@ window.ARSENAL_FEEDS = {
    "cvss": null,
    "sev": null,
    "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-160619",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-160619",
+   "summary": "Under some circumstances, a PaperCut MF device integration will deserialize untrusted data. This allows an unauthenticated attacker with network access and the ability to write a crafted file into a sensitive location to execute arbitrary c…",
+   "date": "2026-12-29T00:18:45.793000+00:00",
+   "cvss": 9.8,
+   "sev": "crit",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-161290",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161290",
+   "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares dNSName, rfc822Name, URI host, and commonName values with name constraints wi…",
+   "date": "2026-12-28T23:18:34.240000+00:00",
+   "cvss": 9.1,
+   "sev": "crit",
+   "platforms": [
+    "web"
+   ]
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-161288",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-161288",
+   "summary": "Forge, also called node-forge, is a native implementation of Transport Layer Security in JavaScript. From 1.4.3 until 1.4.5, pki.verifyCertificateChain() compares wildcard dNSName values literally with excluded name-constraint subtrees. A c…",
+   "date": "2026-12-28T23:18:34.020000+00:00",
+   "cvss": 9.1,
+   "sev": "crit",
+   "platforms": [
+    "web"
+   ]
   },
   {
    "source": "CISA · Advisories",
@@ -372,6 +476,39 @@ window.ARSENAL_FEEDS = {
   {
    "source": "NVD · CVE notés CVSS",
    "kind": "cve",
+   "title": "CVE-2026-158961",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158961",
+   "summary": "Pinry before 2.1.17 contains a stored cross-site scripting vulnerability in ImageManager.create_for_url() that allows authenticated users to store HTML files by naming fetched images after the URL path segment. Attackers can make the server…",
+   "date": "2026-12-23T17:18:26.100000+00:00",
+   "cvss": 8.5,
+   "sev": "high",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-158949",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158949",
+   "summary": "daily_stock_analysis before 3.14.2 contains a path traversal vulnerability in the serve_spa handler for the /{full_path:path} route in api/app.py that allows unauthenticated attackers to read files outside the static directory. Attackers ca…",
+   "date": "2026-12-23T17:18:23.787000+00:00",
+   "cvss": 8.7,
+   "sev": "high",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
+   "title": "CVE-2026-158943",
+   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158943",
+   "summary": "agentmemory before 0.9.18 contains an origin validation error in the viewer server that allows remote attackers to reach the authenticated REST API proxy by never validating the Host header. Attackers can lure users to a malicious page and…",
+   "date": "2026-12-23T17:18:22.620000+00:00",
+   "cvss": 8.6,
+   "sev": "high",
+   "platforms": []
+  },
+  {
+   "source": "NVD · CVE notés CVSS",
+   "kind": "cve",
    "title": "CVE-2026-158539",
    "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-158539",
    "summary": "A vulnerability has been found in D-Link DIR-823X 250416. This impacts an unknown function of the file /usr/sbin/goahead. Such manipulation of the argument sessionid leads to missing authentication. The attack may be launched remotely. The…",
@@ -433,138 +570,6 @@ window.ARSENAL_FEEDS = {
    "date": "2026-12-23T00:00:00+00:00",
    "cvss": null,
    "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-156340",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156340",
-   "summary": "A vulnerability was determined in TOTOLINK A950RG up to 4.1.2cu.5268_B20221104. Affected is the function setWiFiWdsAddConfig of the file wireless.so. Executing a manipulation of the argument wdsList can lead to stack-based buffer overflow.…",
-   "date": "2026-12-22T19:18:39.960000+00:00",
-   "cvss": 9.1,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-156337",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156337",
-   "summary": "A flaw has been found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. The impacted element is the function setWiFiRepeaterConfig in the library /lib/cste_modules/wireless.so. This manipulation of the argument apcliKey causes stack-based buffer o…",
-   "date": "2026-12-22T19:18:39.697000+00:00",
-   "cvss": 9.1,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-156255",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156255",
-   "summary": "A security vulnerability has been detected in Linksys Velop LN1100 1.0.9.216616. This impacts an unknown function of the file /cgi-bin/container.cgi?CMD=install of the component Web Interface CGI Handler. Such manipulation of the argument c…",
-   "date": "2026-12-22T19:18:38.630000+00:00",
-   "cvss": 9.9,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-155820",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-155820",
-   "summary": "StudERP 17.1.1 contains an unrestricted file upload vulnerability in the photo field of the guru/profile/update teacher profile endpoint, which does not validate the extension or content of uploaded files and stores them in a web-accessible…",
-   "date": "2026-12-22T17:19:02.250000+00:00",
-   "cvss": 8.8,
-   "sev": "high",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-157933",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157933",
-   "summary": "Hanko before 3.1.0 contains an improper authentication vulnerability in LinkAccount() that skips the email verification check for Flow API OAuth/OIDC logins. Unauthenticated attackers can sign in at a configured provider with an unverified…",
-   "date": "2026-12-22T16:24:22.477000+00:00",
-   "cvss": 9.3,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-157907",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157907",
-   "summary": "PiGallery2 3.5.2 before 4.0.0 contains an improper authentication vulnerability in OIDCAuthService that maps OIDC logins to local users by the email local-part. Attackers holding an account at the configured OpenID Connect provider with a m…",
-   "date": "2026-12-22T16:24:13.213000+00:00",
-   "cvss": 9.2,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-157897",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157897",
-   "summary": "SeaDoc sdoc-server through 3.0.11 contains a prototype pollution vulnerability in applyOperations() that allows authenticated users or edit-enabled share link holders to write Object.prototype keys via crafted slate operations. Attackers ca…",
-   "date": "2026-12-22T16:24:08.600000+00:00",
-   "cvss": 9.9,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-156911",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156911",
-   "summary": "A vulnerability was found in Edimax BR-6428nS 1.16. This impacts the function formUpload of the file /bin/webs of the component Web Server. The manipulation of the argument binary results in improper verification of cryptographic signature.…",
-   "date": "2026-12-22T16:23:36.777000+00:00",
-   "cvss": 10.0,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-157867",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-157867",
-   "summary": "FUXA before 1.3.5 contains an excessive iteration vulnerability in the GET /api/daq handler that allows remote attackers to exhaust server resources by supplying an unvalidated sids length. Attackers can send a query whose sids is a JSON ob…",
-   "date": "2026-12-22T15:18:47.020000+00:00",
-   "cvss": 8.7,
-   "sev": "high",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-156254",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156254",
-   "summary": "A weakness has been identified in Linksys Velop LN1100 1.0.9.216616. This affects the function ExecSysCommand of the component JNAP Diagnostics. This manipulation of the argument cmd/param causes os command injection. It is possible to init…",
-   "date": "2026-12-22T14:20:02.710000+00:00",
-   "cvss": 9.1,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-156354",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156354",
-   "summary": "A flaw has been found in D-Link DCS-933L 1.14.11. This affects the function landap_change_idpassword of the component lanconfig. This manipulation causes os command injection. The attack can be initiated remotely. The exploit has been publi…",
-   "date": "2026-12-22T13:19:22.483000+00:00",
-   "cvss": 10.0,
-   "sev": "crit",
-   "platforms": []
-  },
-  {
-   "source": "NVD · CVE notés CVSS",
-   "kind": "cve",
-   "title": "CVE-2026-156339",
-   "link": "https://nvd.nist.gov/vuln/detail/CVE-2026-156339",
-   "summary": "A vulnerability was found in TOTOLINK A950RG 4.1.2cu.5268_B20221104. This impacts the function setIPv6LanCfg.set_DhcpSParam in the library /lib/cste_modules/ipv6.so. Performing a manipulation of the argument interfacenameds results in stack…",
-   "date": "2026-12-22T13:19:21.017000+00:00",
-   "cvss": 9.1,
-   "sev": "crit",
    "platforms": []
   },
   {
