@@ -1,6 +1,6 @@
 /* Généré automatiquement par scripts/build_feeds.py — NE PAS éditer à la main */
 window.ARSENAL_FEEDS = {
- "updated": "2027-01-01T19:56:40+00:00",
+ "updated": "2027-01-02T06:36:08+00:00",
  "sources": [
   {
    "name": "CERT-FR · Alertes",
@@ -53,6 +53,21 @@ window.ARSENAL_FEEDS = {
   }
  ],
  "items": [
+  {
+   "source": "The Hacker News",
+   "kind": "news",
+   "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+   "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+   "summary": "The first known exploit chain targeting iOS 27 has emerged and threat actors are actively using it to infect targets via Apple's Safari web browser, according to new findings from iVerify and Report URI. The exploit code has been codenamed…",
+   "date": "2027-01-02T01:52:58+00:00",
+   "cvss": null,
+   "sev": null,
+   "platforms": [
+    "macos",
+    "ios",
+    "web"
+   ]
+  },
   {
    "source": "The Hacker News",
    "kind": "news",
@@ -224,17 +239,6 @@ window.ARSENAL_FEEDS = {
    "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
    "summary": "Attackers took over the work accounts of two Zoho employees through social engineering and used one of the accounts to \"copy information from the system where we keep our customer records,\" the business software maker said this week. No log…",
    "date": "2026-12-31T01:18:44+00:00",
-   "cvss": null,
-   "sev": null,
-   "platforms": []
-  },
-  {
-   "source": "The Hacker News",
-   "kind": "news",
-   "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-   "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-   "summary": "An artificial intelligence (AI)-assisted operation has abused the anonymous ticket-creation functionality on HaloPSA 24 days before details of Halo2Shell became public. The activity involved Numa, an AI agent harness that's assessed to be u…",
-   "date": "2026-12-31T01:14:13+00:00",
    "cvss": null,
    "sev": null,
    "platforms": []
